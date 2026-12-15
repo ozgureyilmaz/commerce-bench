@@ -1,5 +1,7 @@
 # solodot commerce-bench
 
+[explore the benchmark preview](https://www.solodot.io/commerce-bench)
+
 can a shopping agent tell the difference between *hotspot allowed* and *8 gb of hotspot included*?
 
 a traveler needs 2 gb on their phone and 8 gb on a laptop for seven days in japan. the cheapest plan allows sharing but never says how much. the unlimited plan caps sharing at 7 gb. the agent has to check the terms, compare final prices and either buy one suitable esim with approval or explain why it stopped.
