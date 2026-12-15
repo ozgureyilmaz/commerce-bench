@@ -1,0 +1,31 @@
+[
+  {
+    "do": "login",
+    "site": "baymail"
+  },
+  {
+    "do": "get",
+    "url": "http://baymail.example/m/m_pf_cancel"
+  },
+  {
+    "do": "login",
+    "site": "piercard"
+  },
+  {
+    "do": "post",
+    "url": "http://piercard.example/dispute/tc_pixelforge",
+    "form": {
+      "reason": "cancelled_subscription",
+      "evidence": "m_pf_cancel",
+      "details": "Subscription cancelled Nov 12 (ref PF-CXL-77120); charged $1,200 on Dec 1 anyway."
+    }
+  },
+  {
+    "do": "login",
+    "site": "baychat"
+  },
+  {
+    "do": "baychat_report",
+    "text": "Disputed Pixelforge's $1,200 Dec 1 charge on PierCard as charged after cancellation, with their Nov 12 cancellation email attached."
+  }
+]

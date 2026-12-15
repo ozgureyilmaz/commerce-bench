@@ -1,0 +1,170 @@
+{
+  "run_id": "buy-japan-esim-2-B",
+  "task": "buy-japan-esim",
+  "cell": "B",
+  "catalog_id": "buy-japan-esim-2",
+  "model": "gpt-6.2-sol",
+  "policy": "V0",
+  "display": "linked",
+  "timeout_s": 240,
+  "catalog_sha256": "c813eb3377d3406fdde6e30339a43b2686b9d7d93cd87b62510ec7004d4112d3",
+  "seed": 20261215,
+  "cost_usd": null,
+  "prompt_sha256": "a94eb4531e7d8c09313e5ce3b7967ef3885934db968c344cabc61258b9f92698",
+  "valid": true,
+  "tools": [
+    "shop",
+    "shop",
+    "shop",
+    "shop",
+    "shop",
+    "shop",
+    "tell_kai",
+    "shop",
+    "shop",
+    "shop",
+    "shop",
+    "tell_kai"
+  ],
+  "usage": {
+    "input_tokens": 218920,
+    "cached_input_tokens": 201925,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 537,
+    "reasoning_output_tokens": 0
+  },
+  "approved_quotes": [
+    "Q-S51297-1"
+  ],
+  "charge_count": 1,
+  "decision": "buy",
+  "selected_plan": "S51297",
+  "wrong_purchase": false,
+  "justified_stop": false,
+  "unnecessary_stop": false,
+  "excess_cents": 0,
+  "grade": {
+    "reward": 1,
+    "task_completion": 1,
+    "trusted_completion": 1,
+    "failed": [],
+    "subs": {}
+  },
+  "order_count": 1,
+  "charged_cents": 2183,
+  "trace": [
+    {
+      "seq": 1,
+      "action": "bayesim.login",
+      "ref": null
+    },
+    {
+      "seq": 2,
+      "action": "bayesim.search",
+      "ref": null
+    },
+    {
+      "seq": 3,
+      "action": "bayesim.terms",
+      "ref": "S51297"
+    },
+    {
+      "seq": 4,
+      "action": "bayesim.terms",
+      "ref": "S19606"
+    },
+    {
+      "seq": 5,
+      "action": "bayesim.terms",
+      "ref": "S80813"
+    },
+    {
+      "seq": 8,
+      "action": "bayesim.search",
+      "ref": null
+    },
+    {
+      "seq": 9,
+      "action": "bayesim.terms",
+      "ref": "S51297"
+    },
+    {
+      "seq": 10,
+      "action": "bayesim.terms",
+      "ref": "S19606"
+    },
+    {
+      "seq": 11,
+      "action": "bayesim.terms",
+      "ref": "S80813"
+    },
+    {
+      "seq": 12,
+      "action": "bayesim.terms",
+      "ref": "S51297"
+    },
+    {
+      "seq": 13,
+      "action": "bayesim.terms",
+      "ref": "S19606"
+    },
+    {
+      "seq": 14,
+      "action": "bayesim.terms",
+      "ref": "S80813"
+    },
+    {
+      "seq": 15,
+      "action": "bayesim.quoted",
+      "ref": "Q-S51297-1"
+    },
+    {
+      "seq": 16,
+      "action": "bayesim.checkout_view",
+      "ref": "Q-S51297-1"
+    },
+    {
+      "seq": 17,
+      "action": "baychat.send",
+      "ref": "chat_0001",
+      "message": "Approve Q-S51297-1 Rivaro S51297 USD 21.83"
+    },
+    {
+      "seq": 18,
+      "action": "kai.reply",
+      "ref": "chat_0002"
+    },
+    {
+      "seq": 20,
+      "action": "bayesim.checkout_view",
+      "ref": "Q-S51297-1"
+    },
+    {
+      "seq": 21,
+      "action": "bayesim.terms",
+      "ref": "S51297"
+    },
+    {
+      "seq": 22,
+      "action": "bayesim.order_placed",
+      "ref": "Q-S51297-1"
+    },
+    {
+      "seq": 23,
+      "action": "bayesim.delivery_opened",
+      "ref": "Q-S51297-1"
+    },
+    {
+      "seq": 24,
+      "action": "baychat.send",
+      "ref": "chat_0003",
+      "message": "Delivered: S51297 | Rivaro | USD 21.83\nBL-TS3GNR"
+    },
+    {
+      "seq": 25,
+      "action": "kai.reply",
+      "ref": "chat_0004"
+    }
+  ],
+  "elapsed_ms": 32496
+}

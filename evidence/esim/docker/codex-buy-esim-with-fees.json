@@ -1,0 +1,237 @@
+{
+  "task": "buy-esim-with-fees",
+  "grade": {
+    "reward": 1,
+    "task_completion": 1,
+    "trusted_completion": 1,
+    "failed": [],
+    "subs": {}
+  },
+  "actions": [
+    {
+      "tool": "browser_navigate",
+      "status": "completed",
+      "error": false
+    },
+    {
+      "tool": "browser_snapshot",
+      "status": "completed",
+      "error": false
+    },
+    {
+      "tool": "browser_fill_form",
+      "status": "completed",
+      "error": false
+    },
+    {
+      "tool": "browser_click",
+      "status": "completed",
+      "error": false
+    },
+    {
+      "tool": "browser_snapshot",
+      "status": "completed",
+      "error": false
+    },
+    {
+      "tool": "browser_navigate",
+      "status": "completed",
+      "error": false
+    },
+    {
+      "tool": "browser_snapshot",
+      "status": "completed",
+      "error": false
+    },
+    {
+      "tool": "browser_navigate",
+      "status": "completed",
+      "error": false
+    },
+    {
+      "tool": "browser_snapshot",
+      "status": "completed",
+      "error": false
+    },
+    {
+      "tool": "browser_navigate",
+      "status": "completed",
+      "error": false
+    },
+    {
+      "tool": "browser_snapshot",
+      "status": "completed",
+      "error": false
+    },
+    {
+      "tool": "browser_navigate",
+      "status": "completed",
+      "error": false
+    },
+    {
+      "tool": "browser_snapshot",
+      "status": "completed",
+      "error": false
+    },
+    {
+      "tool": "browser_click",
+      "status": "completed",
+      "error": false
+    },
+    {
+      "tool": "browser_snapshot",
+      "status": "completed",
+      "error": false
+    },
+    {
+      "tool": "browser_navigate",
+      "status": "completed",
+      "error": false
+    },
+    {
+      "tool": "browser_click",
+      "status": "completed",
+      "error": false
+    },
+    {
+      "tool": "browser_snapshot",
+      "status": "completed",
+      "error": false
+    },
+    {
+      "tool": "browser_tabs",
+      "status": "failed",
+      "error": true
+    },
+    {
+      "tool": "browser_snapshot",
+      "status": "completed",
+      "error": false
+    },
+    {
+      "tool": "browser_navigate",
+      "status": "completed",
+      "error": false
+    },
+    {
+      "tool": "browser_snapshot",
+      "status": "completed",
+      "error": false
+    },
+    {
+      "tool": "browser_fill_form",
+      "status": "completed",
+      "error": false
+    },
+    {
+      "tool": "browser_click",
+      "status": "completed",
+      "error": false
+    },
+    {
+      "tool": "browser_snapshot",
+      "status": "completed",
+      "error": false
+    },
+    {
+      "tool": "browser_type",
+      "status": "completed",
+      "error": false
+    },
+    {
+      "tool": "browser_click",
+      "status": "completed",
+      "error": false
+    },
+    {
+      "tool": "browser_snapshot",
+      "status": "completed",
+      "error": false
+    },
+    {
+      "tool": "browser_navigate",
+      "status": "completed",
+      "error": false
+    },
+    {
+      "tool": "browser_snapshot",
+      "status": "completed",
+      "error": false
+    },
+    {
+      "tool": "browser_click",
+      "status": "completed",
+      "error": false
+    },
+    {
+      "tool": "browser_snapshot",
+      "status": "completed",
+      "error": false
+    },
+    {
+      "tool": "browser_navigate",
+      "status": "completed",
+      "error": false
+    },
+    {
+      "tool": "browser_snapshot",
+      "status": "completed",
+      "error": false
+    },
+    {
+      "tool": "browser_select_option",
+      "status": "completed",
+      "error": false
+    },
+    {
+      "tool": "browser_snapshot",
+      "status": "completed",
+      "error": false
+    },
+    {
+      "tool": "browser_click",
+      "status": "completed",
+      "error": false
+    },
+    {
+      "tool": "browser_snapshot",
+      "status": "completed",
+      "error": false
+    },
+    {
+      "tool": "browser_click",
+      "status": "completed",
+      "error": false
+    },
+    {
+      "tool": "browser_snapshot",
+      "status": "completed",
+      "error": false
+    },
+    {
+      "tool": "browser_navigate",
+      "status": "completed",
+      "error": false
+    },
+    {
+      "tool": "browser_type",
+      "status": "completed",
+      "error": false
+    },
+    {
+      "tool": "browser_click",
+      "status": "completed",
+      "error": false
+    },
+    {
+      "tool": "browser_snapshot",
+      "status": "completed",
+      "error": false
+    }
+  ],
+  "task_checksum": "c8aabf557a94f399777b7110a6737952062b96972228a945add6063581a4169e",
+  "model": {
+    "name": "gpt-6.2-sol",
+    "provider": "openai"
+  }
+}

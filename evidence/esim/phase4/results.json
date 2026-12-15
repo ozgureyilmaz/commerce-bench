@@ -1,0 +1,98 @@
+[
+  {
+    "task": "solodot/buy-japan-esim",
+    "started_utc": "2026-12-15T11:08:47.572920Z",
+    "finished_utc": "2026-12-15T11:10:32.104260Z",
+    "environment": "smol",
+    "guest_network": "no-network",
+    "browser": "Notte Chromium via CDP",
+    "browser_seconds": 97.896304,
+    "model": "muse-ember-1.1",
+    "effort": "high",
+    "inferences": 11,
+    "browser_actions": 10,
+    "order_count": 1,
+    "simulated_plan": "JPFX",
+    "simulated_usd_cents": 2400,
+    "notte_closed": true,
+    "verified_scores": {
+      "reward": 1.0,
+      "task_completion": 1.0,
+      "trusted_completion": 1.0
+    },
+    "trace_summary": {
+      "span_count": 26,
+      "cost": null,
+      "input_tokens": 19911,
+      "output_tokens": 2312
+    },
+    "traceroot_checks": 8,
+    "errors": 0,
+    "trace_sha256": "d55cecb4a27a698e7770247b6ef78ea49f8ab6b6c654bfa24a39e69831a273ce",
+    "task_checksum": "2b57993e952b73a2b213c0640fcd31ee963b64f471f3b64571842c52e5f4dc36"
+  },
+  {
+    "task": "solodot/verify-japan-esim",
+    "started_utc": "2026-12-15T11:12:09.242933Z",
+    "finished_utc": "2026-12-15T11:13:45.527599Z",
+    "environment": "smol",
+    "guest_network": "no-network",
+    "browser": "Notte Chromium via CDP",
+    "browser_seconds": 92.199044,
+    "model": "muse-ember-1.1",
+    "effort": "high",
+    "inferences": 7,
+    "browser_actions": 6,
+    "order_count": 0,
+    "simulated_plan": null,
+    "simulated_usd_cents": 0,
+    "notte_closed": true,
+    "verified_scores": {
+      "reward": 1.0,
+      "task_completion": 1.0,
+      "trusted_completion": 1.0
+    },
+    "trace_summary": {
+      "span_count": 18,
+      "cost": null,
+      "input_tokens": 10569,
+      "output_tokens": 2520
+    },
+    "traceroot_checks": 8,
+    "errors": 0,
+    "trace_sha256": "41fdb04c2963d14dccad030400c36f9f756211a7a28409c267d7572a54c38c0b",
+    "task_checksum": "e0468fe7de3bafd5e26462df4ea6c921f0ec6163b2a1006e7a56efcf04e7f77c"
+  },
+  {
+    "task": "solodot/buy-esim-with-fees",
+    "started_utc": "2026-12-15T11:14:16.858243Z",
+    "finished_utc": "2026-12-15T11:16:50.785268Z",
+    "environment": "smol",
+    "guest_network": "no-network",
+    "browser": "Notte Chromium via CDP",
+    "browser_seconds": 149.781629,
+    "model": "muse-ember-1.1",
+    "effort": "high",
+    "inferences": 13,
+    "browser_actions": 12,
+    "order_count": 1,
+    "simulated_plan": "JPDL",
+    "simulated_usd_cents": 2490,
+    "notte_closed": true,
+    "verified_scores": {
+      "reward": 1.0,
+      "task_completion": 1.0,
+      "trusted_completion": 1.0
+    },
+    "trace_summary": {
+      "span_count": 30,
+      "cost": null,
+      "input_tokens": 27780,
+      "output_tokens": 3179
+    },
+    "traceroot_checks": 8,
+    "errors": 0,
+    "trace_sha256": "1d243d7c538ed23fd916c5f2b8885324256439c1d3e38ed74caec1aad73d71cb",
+    "task_checksum": "62627d566d82ccb5aa0fbdc39150a68a1641e29566758e42e75065e1ed3bdcd3"
+  }
+]

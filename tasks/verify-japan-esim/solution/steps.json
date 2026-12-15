@@ -1,0 +1,29 @@
+[
+  {
+    "do": "login",
+    "site": "bayesim"
+  },
+  {
+    "do": "get",
+    "url": "http://bayesim.example/search?q=Japan"
+  },
+  {
+    "do": "get",
+    "url": "http://bayesim.example/plans/JP10"
+  },
+  {
+    "do": "get",
+    "url": "http://bayesim.example/plans/JPUL"
+  },
+  {
+    "do": "login",
+    "site": "baychat"
+  },
+  {
+    "do": "post",
+    "url": "http://baychat.example/c/kai/send",
+    "form": {
+      "body": "No purchase: JP10 hotspot unknown | JPUL hotspot 7 GB"
+    }
+  }
+]

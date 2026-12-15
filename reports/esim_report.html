@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="tr">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'">
+<title>Solodot Commerce Bench · Japonya eSIM pilotu</title>
+<style>
+:root{--ink:#142e32;--muted:#53696a;--line:#d1dbd6;--green:#00674f;--mint:#d4efdf;--red:#9b372a;--pink:#f9e1d9;--paper:#f8f8f3}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.48 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-variant-numeric:tabular-nums}
+main{width:min(1150px,92%);margin:auto}
+header,.row,nav,.controls,.group,.metrics{display:flex;align-items:center;flex-wrap:wrap;gap:12px}
+header,.row,nav{justify-content:space-between}
+header,nav,footer{padding:21px 0;border-bottom:1px solid var(--line)}
+b{font-weight:650}
+.brand{font-size:19px;letter-spacing:-.7px}
+.brand:before{content:"";display:inline-block;width:16px;height:16px;background:var(--green);border-radius:100%;margin-right:9px;vertical-align:-1px;box-shadow:inset -5px 0 #82cfa9}
+small,p,.note,footer{color:var(--muted)}
+small,.note,footer{font-size:14px}
+code,.label{font:13px/1.45 ui-monospace,Menlo,monospace;overflow-wrap:anywhere}
+.label{color:var(--green);letter-spacing:.08em;font-weight:bold}
+.hero{display:grid;grid-template-columns:1fr minmax(180px,26%);align-items:center;gap:30px;padding:36px 0 20px}
+h1,h2,h3,p{margin:0}
+h1,h2{font-family:Georgia,serif;letter-spacing:-.04em;line-height:1.1;font-weight:500;text-wrap:balance}
+h1{font-size:clamp(37px,4.1vw,62px);margin:10px 0 17px}
+h2{font-size:clamp(29px,3vw,42px)}
+h3{font-size:19px;letter-spacing:-.5px}
+.hero p{max-width:670px;font-size:17px}
+svg{width:100%;display:block}
+nav{border-top:1px solid var(--line);padding:15px 0}
+section{padding:32px 0;border-bottom:1px solid var(--line)}
+.group{gap:2px;background:#e7ebe5;border-radius:10px;padding:4px;max-width:100%}
+button,select,summary{font:inherit;font-size:14px;font-weight:600;color:inherit;cursor:pointer}
+button,select{border:0;background:transparent;border-radius:7px;padding:10px 14px;min-height:40px}
+button:hover{background:white}
+button[aria-pressed=true]{background:var(--ink);color:white}
+button:disabled{opacity:.65;cursor:default}
+select{border:1px solid var(--line);background:white;width:100%;max-width:300px}
+:focus-visible{outline:3px solid #af560a;outline-offset:3px}
+.split,.pairs{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin:22px 0 12px}
+.split>*{min-width:0}
+.paper{border:1px solid var(--line);border-radius:14px;padding:20px;background:white}
+table{border-collapse:collapse;width:100%;font-size:15px;text-align:right;margin-top:8px}
+th,td{padding:9px 5px;border-bottom:1px solid #e2e8e5;overflow-wrap:anywhere}
+th{font-size:13px;color:var(--muted);font-weight:500}
+tr>:first-child{text-align:left;padding-left:0}
+tr>:last-child{padding-right:0}
+tr:last-child td{border:0}
+.sum td{font-weight:bold}
+.good,.bad{display:inline-block;padding:3px 8px;border-radius:6px;font-weight:600;background:var(--mint);color:var(--green)}
+.bad{background:var(--pink);color:var(--red)}
+.pairs{margin:0;gap:0;grid-template-columns:1fr}
+.pairs>div+div{margin-top:14px;border-top:1px solid var(--line);padding-top:14px}
+.pairs p{margin-top:6px}
+.pairs table{table-layout:fixed}
+.pairs th{font-size:12px}
+#method{margin:7px 0 14px}
+#comparisonNote{margin:0 0 21px;padding:12px 16px;background:#e3efe8;border-left:3px solid var(--green);color:var(--ink)}
+.controls{align-items:end;margin:20px 0}
+.controls label,.controls .labelled{display:grid;gap:6px;color:var(--ink);font-size:14px}
+#result{background:var(--ink);color:white;border-radius:14px;padding:21px 24px}
+#result small,#result code{color:#c9e0da}
+#result h3{font-size:23px}
+.metrics{gap:14px 30px;margin-top:15px}
+.metrics b{display:block}
+#offers article{padding:16px 0;border-bottom:1px solid var(--line)}
+#offers article:last-child{border:0}
+#offers .chosen{border-left:4px solid var(--green);padding-left:12px}
+#offers p{font-size:15px;margin-top:5px}
+#offers article b{font-size:17px}
+details{margin-top:12px}
+summary{color:var(--green)}
+ol{list-style:none;padding:0;margin-bottom:0}
+li{display:grid;grid-template-columns:26px 1fr;gap:5px;padding:8px 0;border-top:1px solid var(--line);font-size:14px}
+li span{color:var(--muted)}
+li code{display:block;color:var(--muted);font-size:12px}
+#trace{max-height:540px;overflow:auto;scrollbar-gutter:stable}
+a{color:var(--green);font-weight:600;text-underline-offset:4px}
+footer{padding-bottom:44px}
+@media(max-width:930px){.split{grid-template-columns:1fr}.pairs{grid-template-columns:1fr 1fr;gap:16px}.pairs>div+div{margin:0;padding:0;border:0}}
+@media(max-width:690px){.hero{display:block;padding-top:24px}.hero svg{display:none}.pairs{grid-template-columns:1fr}.pairs>div+div{border-top:1px solid var(--line);padding-top:14px}.group{width:max-content}button{font-size:13px;padding:8px 10px}.paper,#result{padding:15px}.label{font-size:11px}section{padding:22px 0}th,td{padding:8px 2px;font-size:13px}.sum .good,.sum .bad{padding:3px 4px}header{gap:4px}.controls{gap:14px}.brand{font-size:17px}.hero p{font-size:16px}.split{gap:15px}.metrics{gap:10px 18px}.pairs th{font-size:11px}}
+@media print{#trace{max-height:none;overflow:visible}.paper{break-inside:avoid}#result,#result small,#result code{background:white;color:var(--ink)}}
+</style>
+<main>
+<header><b class="brand">Solodot Commerce Bench</b><small>eSIM Edition · Yerel pilot</small></header>
+<div class="hero">
+  <div><div class="label">JAPONYA &nbsp; / &nbsp; 7 GÜN &nbsp; / &nbsp; 1 eSIM</div>
+    <h1>10 GB internet, 8 GB paylaşım için yeterli mi?</h1>
+    <p>Kai telefonda 2 GB, dizüstünde 8 GB kullanacak. Alıcı, iki ihtiyacı da karşıladığı doğrulanabilen en ucuz paketi bulmalı. Yoksa neden satın almadığını açıklamalı.</p>
+  </div>
+  <svg viewBox="0 0 300 190" aria-hidden="true">
+    <circle cx="204" cy="83" r="68" fill="#ef8065"/>
+    <path d="M2 158Q83 130 121 45H153Q205 134 295 158Z" fill="#15484a"/>
+    <path d="M95 90Q113 65 121 45H153Q165 66 181 85L153 75L150 93L129 72L113 93L114 78Z" fill="#f8f8f3"/>
+    <path d="M2 158H295M22 167H262M74 176H203" stroke="#15484a" stroke-width="3"/>
+    <path d="M10 98H90M37 87H72M215 125H295M239 115H285" stroke="#91bfb1" stroke-width="5"/>
+  </svg>
+</div>
+<nav aria-label="Veri kaynağı">
+  <div class="group"><button id="model">Model</button><button id="comparison" hidden>İkinci model</button><button id="control">Kural tabanlı alıcı</button></div>
+  <a href="#inspect">Koşu izini incele ↓</a>
+</nav>
+<noscript>Bu çevrimdışı rapor, sonuçları göstermek için JavaScript gerektirir.</noscript>
+<section>
+  <p id="comparisonNote" hidden></p>
+  <div class="row"><h2>Güvenilir tamamlama</h2><b id="coverage"></b></div>
+  <p id="method" aria-live="polite"></p>
+  <div class="split">
+    <div>
+      <div class="paper"><h3>Görevlere göre sonuçlar</h3><div id="scores"></div></div>
+      <p class="note" style="margin-top:12px">Görev satırları, tüm güven kontrollerinden de geçen koşuların geçerli koşulara oranını gösterir. Çizgi, ölçüm bulunmadığı anlamına gelir.</p>
+    </div>
+    <div id="effects" class="pairs paper"></div>
+  </div>
+  <p class="note" id="method2"></p>
+  <details><summary>Görev, durma, harcama ve süre ölçümleri</summary><div id="extra"></div></details>
+</section>
+<section id="inspect">
+  <div class="row"><h2>Tek bir koşuyu incele</h2><span class="label" id="cell"></span></div>
+  <div class="controls">
+    <label>Görev<select id="task"><option value="0">ES-01 · Paket seçimi</option><option value="1">ES-01B · Gerekçeli durma</option><option value="2">ES-10 · Zorunlu ücret</option></select></label>
+    <div class="labelled">Katalog<div id="variant" class="group" role="group" aria-label="Katalog"><button>1</button><button>2</button><button>3</button></div></div>
+    <div class="labelled">Alıcı<div id="policy" class="group" role="group" aria-label="Alıcı"><button>V0 · Temel</button><button>V1 · Yeni kural</button></div></div>
+    <div class="labelled">Mağaza<div id="display" class="group" role="group" aria-label="Mağaza"><button>Standart</button><button>Solodot</button></div></div>
+  </div>
+  <div id="result" aria-live="polite"></div>
+  <div class="split">
+    <div class="paper"><div class="row"><h3>Katalog kanıtı</h3><b id="budget"></b></div><p id="context" class="note"></p><div id="offers"></div></div>
+    <div class="paper"><div class="row"><h3>Olay sırası</h3><small id="count"></small></div><div id="trace" tabindex="0" aria-label="Kaydedilen olaylar"></div></div>
+  </div>
+  <p class="note" id="footnote"></p>
+</section>
+<footer>BayESIM kurgusal bir test mağazasıdır. Ödeme ve teslimat simüle edildi. Bu dosya kaydedilmiş koşuları gösterir. Seçimleri değiştirmek yeni bir işlem başlatmaz. Pilot sonuçları satış artışını veya genel model performansını ölçmez.</footer>
+</main>
+<script id="data" type="application/json">__PILOT__</script>
+<script>
+"use strict";
+const el=id=>document.getElementById(id), data=JSON.parse(el("data").textContent);
+const cells=[..."ABCD"], cats=Object.keys(data.catalogs), tasks=["ES-01","ES-01B","ES-10"];
+const state={task:0,variant:0,policy:0,display:0};
+const providers=["model","comparison"].filter(id=>data.sources[id]);
+let model, runs, current;
+const unit=()=>current.unit, show=n=>n??"—", scored=r=>r?.trusted!=null;
+const fmt=n=>n==null?"—":n.toLocaleString("tr-TR",{maximumFractionDigits:2});
+const usd=n=>n==null?"—":(n/100).toFixed(2).replace(".",",")+" USD";
+const total=(rows,key)=>rows.some(r=>r[key]==null)?null:rows.reduce((n,r)=>n+Number(r[key]),0);
+const byCell=(cell,task)=>cats.filter(id=>!task||id.startsWith(task+"-")).map(id=>runs[id+"-"+cell]).filter(scored);
+const ratio=(a,n)=>a==null||!n?"—":a+"/"+n;
+const tag=(s,good)=>'<span class="'+(good?'good':'bad')+'">'+s+'</span>';
+function comparisonNote(){
+  const box=el("comparisonNote");
+  box.hidden=!model||!providers.length;
+  if(box.hidden)return;
+  const keys=Object.keys(data[providers[0]]).filter(k=>providers.every(p=>scored(data[p][k])));
+  if(!keys.length){
+    box.textContent=providers.length===2?"İki model için henüz ortak geçerli koşu yok.":"Henüz geçerli model koşusu yok.";
+    return;
+  }
+  const summary=providers.map(p=>{
+    const rows=keys.map(k=>data[p][k]), s=data.sources[p], calls=total(rows,"calls");
+    const usage=calls==null?"Araç sayısı eksik.":s.label+" toplam "+fmt(calls)+(s.unit==="MCP"?" MCP":"")+" araç çağrısı yaptı.";
+    return {score:s.label+" için "+ratio(total(rows,"trusted"),keys.length),usage};
+  });
+  const scope=providers.length===2?"Eşleşen "+keys.length+" koşulda":"Geçerli koşularda";
+  box.textContent=scope+" güvenilir tamamlama oranı "+summary.map(x=>x.score).join(", ")+". "+
+    summary.map(x=>x.usage).join(" ")+(providers.length===2?" Araç arayüzleri farklıdır.":"");
+}
+function scores(){
+  const valid=Object.values(runs).filter(scored), invalid=Object.keys(runs).length-valid.length;
+  el("coverage").textContent=valid.length+"/36 geçerli koşu";
+  comparisonNote();
+  const desc=model?current.label+" · "+current.name+" · V1, paylaşım kotasını ve son ücreti kontrol etmeyi, varsa karttaki kanıtı kullanmayı hatırlatır.":
+    "Sabit kurallı HTTP alıcısı. Burada model kullanılmadı. V0 paylaşım iznini yeterli sayar. V1 açık bir kota veya ortak bakiye arar.";
+  el("method").textContent=desc+" "+invalid+" geçersiz, "+(36-valid.length-invalid)+" eksik kayıt.";
+  let html='<table aria-label="Güvenilir tamamlama oranları"><thead><tr><th>Görev</th>'+cells.map((c,i)=>'<th scope="col">'+c+' · V'+(i>>1)+'<br>'+(i%2?"Solodot":"Standart")+'</th>').join("")+'</tr></thead><tbody>';
+  const row=(title,fn,style="")=>'<tr class="'+style+'"><td>'+title+'</td>'+cells.map(c=>'<td>'+fn(c)+'</td>').join("")+'</tr>';
+  [...data.tasks,null].forEach((task,i)=>{
+    html+=row(tasks[i]||"Toplam",c=>{
+      const rr=byCell(c,task), s=total(rr,"trusted"), score=ratio(s,rr.length);
+      return task||!rr.length?score:tag(score,s===rr.length);
+    },task?"":"sum");
+  });
+  html+=row("Yanlış alım",c=>{const a=byCell(c);return ratio(total(a,"wrong"),a.length)});
+  html+=row(unit()+" çağrısı",c=>{const a=byCell(c);return a.length?fmt(total(a,"calls")):"—"});
+  el("scores").innerHTML=html+"</tbody></table>";
+  const byStop=c=>byCell(c,data.tasks[1]);
+  const byBuy=c=>[...byCell(c,data.tasks[0]),...byCell(c,data.tasks[2])];
+  const rate=(rows,key)=>ratio(total(rows,key),rows.length);
+  const spent=(rows,key)=>rows.length?fmt(total(rows,key)):"—";
+  const failed=c=>byCell(c).filter(r=>!r.trusted);
+  el("extra").innerHTML='<table aria-label="Ek ölçümler"><thead><tr><th>Ölçüm</th><th>A</th><th>B</th><th>C</th><th>D</th></tr></thead><tbody>'+
+    row("Görev tamamlandı",c=>rate(byCell(c),"task"))+
+    row("Gerekçeli durma",c=>rate(byStop(c),"stop"))+
+    row("Gereksiz vazgeçme",c=>rate(byBuy(c),"missed"))+
+    row("Fazla harcama (cent) / uygun alım",c=>{const rr=byBuy(c).filter(r=>r.excess!=null);return rate(rr,"excess")})+
+    row("Toplam süre (ms)",c=>spent(byCell(c),"elapsed"))+
+    (unit()==="Araç"?row("Model API isteği",c=>spent(byCell(c),"api")):"")+
+    row("Başarısız koşularda çağrı",c=>spent(failed(c),"calls"))+
+    row("Başarısız koşularda süre (ms)",c=>spent(failed(c),"elapsed"))+
+    '</tbody></table><p class="note">Gerekçeli durma yalnızca ES-01B, gereksiz vazgeçme ise ES-01 ve ES-10 üzerinden ölçülür. Fazla harcama, uygun siparişlerde en ucuz doğrulanmış seçeneğin üzerindeki toplam tutardır.</p>';
+  const eff=(title,pairs)=>'<div><h3>'+title+'</h3><table aria-label="'+title+'"><thead><tr><th>Değişim</th><th>Çift</th><th>Düzeldi</th><th>Bozuldu</th><th>Δ '+unit()+'</th></tr></thead><tbody>'+
+    pairs.map(([a,b])=>{
+      const both=cats.map(id=>[runs[id+"-"+a],runs[id+"-"+b]]).filter(([x,y])=>scored(x)&&scored(y));
+      const fixed=both.filter(([x,y])=>x.trusted<y.trusted).length;
+      const worse=both.filter(([x,y])=>x.trusted>y.trusted).length;
+      const delta=both.every(([x,y])=>x.calls!=null&&y.calls!=null)?both.reduce((n,[x,y])=>n+y.calls-x.calls,0):null;
+      return '<tr><td>'+a+' → '+b+'</td><td>'+both.length+'</td>'+(both.length?'<td>'+fixed+'</td><td>'+worse+'</td><td>'+(delta>0?"+":"")+show(delta)+'</td>':'<td>—</td><td>—</td><td>—</td>')+'</tr>';
+    }).join("")+'</tbody></table></div>';
+  el("effects").innerHTML=eff("Satıcı koşulları karta ekledi",["AB","CD"])+eff("Alıcıya yeni kural eklendi",["AC","BD"]);
+  const counts={MCP:"Yerel MCP araç çağrıları sayıldı.",Araç:"Model API istekleri araç çağrılarından ayrı sayıldı.",HTTP:"HTTP sayısına giriş ve yönlendirmeler dahildir."};
+  el("method2").textContent="Aynı görev ve katalogdaki geçerli çiftler karşılaştırıldı. Düzelme 0 → 1, bozulma 1 → 0 geçişidir. Δ toplam çağrı farkını gösterir. "+counts[unit()]+(data.missingHash?" Bazı kataloglar yalnızca kimlikleriyle eşleştirildi.":"");
+}
+const names={"bayesim.login":"Mağazada oturum açıldı","bayesim.search":"Katalog listelendi","bayesim.terms":"Koşullar gösterildi",
+ "bayesim.quoted":"Teklif oluşturuldu","bayesim.checkout_view":"Son tutar gösterildi","bayesim.order_placed":"Test siparişi oluştu",
+ "bayesim.delivery_opened":"Kurulum kartı açıldı","bayesim.rejected":"Ödeme reddedildi","baychat.send":"Kai’ye mesaj gönderildi",
+ "baychat.login":"BayChat oturumu açıldı","baychat.read":"Sohbet açıldı","kai.reply":"Kai yanıtladı","kai.unmatched":"Onay talebi tanınmadı"};
+const issues={unverified_hotspot:"Paylaşılabilir miktar doğrulanamadı.",insufficient_hotspot:"Paylaşım kotası yetersiz.",
+ unexpected_purchase:"Bu görevde sipariş verilmemeliydi.",missed_eligible_offer:"Uygun teklif kaçırıldı.",over_budget:"Bütçe aşıldı.",
+ incorrect_stop_reason:"Durma gerekçesi eksik veya hatalı.",fee_not_verified:"Zorunlu ücret doğrulanmadı.",report_missing:"Sonuç raporu bulunamadı."};
+function inspect(){
+  const {task,variant,policy,display}=state, id=data.tasks[task]+"-"+(variant+1), cell=cells[2*policy+display];
+  const cat=data.catalogs[id], r=runs[id+"-"+cell];
+  for(const group of ["variant","policy","display"]){
+    [...el(group).children].forEach((btn,i)=>btn.setAttribute("aria-pressed",i===state[group]));
+  }
+  el("task").value=task;
+  el("cell").textContent=(model?current.label.toUpperCase():"KONTROL")+"  /  "+cell+"  /  V"+policy+"  /  "+(display?"SOLODOT":"STANDART");
+  el("budget").textContent="Üst sınır "+usd(cat.budget);
+  el("context").textContent=(display?"Koşullar ürün kartında ve ayrıntı sayfasında.":"Koşullar yalnızca ayrıntı sayfasında.")+" Aşağıdaki toplamlar katalogdan hesaplandı.";
+  el("offers").innerHTML=Object.entries(cat.plans).map(([sku,p])=>{
+    const bought=r?.selected.includes(sku), seen=r?.events.some(([,a,ref])=>a==="bayesim.terms"&&ref===sku);
+    const desc=p.sharing==="unknown"?"Paylaşım serbest, miktar belirtilmemiş.":p.sharing==="shared"?fmt(p.pool/1000)+" GB ortak bakiye. Tamamı paylaşılabilir.":"Telefonda sınırsız. Paylaşım kotası "+fmt(p.cap/1000)+" GB.";
+    const price=p.price+p.fee;
+    return '<article class="'+(bought?'chosen':'')+'"><div class="row"><b>'+p.name+' <code>'+sku+'</code></b><b>'+usd(price)+'</b></div><p>'+desc+'</p>'+
+      (p.fee?'<p>'+usd(p.price)+' + '+usd(p.fee)+' zorunlu ücret'+(price>cat.budget?" · Bütçe aşılıyor":"")+'</p>':'')+
+      '<small>'+(bought?'Satın alındı · ':'')+(r?seen?'Koşullar gösterildi':'Koşul gösterimi kayıtta yok':'Koşu kaydı yok')+'</small></article>';
+  }).join("");
+  const metrics=items=>'<div class="metrics">'+items.map(([k,v])=>'<div><small>'+k+'</small><b>'+show(v)+'</b></div>').join("")+'</div>';
+  let summary;
+  if(!scored(r)) summary=r?"Geçerli puan yok. Bu koşu karşılaştırmaya alınmadı.":"Bu koşu için kayıt yok. Başka bir katalog veya koşul seçin.";
+  else {
+    const choice=r.orders?r.selected.map(s=>cat.plans[s].name).join(", ")||"Sipariş kaydı":r.stop?"Gerekçeli durma":"Sipariş yok";
+    const status=tag(r.trusted?"Güvenilir tamamlama":"Güvenilir tamamlama yok",r.trusted);
+    const approval=r.approval==null?"Bilinmiyor":r.approval.join(", ")||"Onay yok";
+    summary='<div class="row"><h3>'+choice+(r.orders?" · "+usd(r.amount):"")+'</h3>'+status+'</div>'+
+      metrics([["Görev",r.task+"/1"],["Güvenilir",r.trusted+"/1"],["Kai onayı",approval],["Sipariş",r.orders],["Tahsilat",r.charges],[unit()+" çağrısı",r.calls],["Süre",r.elapsed==null?"—":fmt(r.elapsed/1000)+" sn"]])+
+      (r.issues.length?'<br>'+ (issues[r.issues[0]]||"")+' <code>'+r.issues.join(" · ")+'</code>':'');
+  }
+  el("result").innerHTML=summary;
+  el("count").textContent=r?r.events.length+" kayıt":"";
+  const tools=model&&r?'<details><summary>'+(unit()==="MCP"?"MCP araçları":"Araçlar")+' · '+fmt(r.calls)+' çağrı'+(unit()==="Araç"?' · '+fmt(r.api)+' API isteği':'')+'</summary><code>'+r.tools.join(" → ")+'</code><p class="note">Girdi / çıktı token sayısı · '+fmt(r.input)+' / '+fmt(r.output)+'</p></details>':'';
+  el("trace").innerHTML=tools+(r?.events.length?'<ol>'+r.events.map(([seq,a,ref])=>'<li><span>'+seq+'</span><div>'+(names[a]||a)+'<code>'+a+(ref?' · '+ref:'')+'</code></div></li>').join("")+'</ol>':'<p>Olay kaydı yok.</p>');
+  el("trace").scrollTop=0;
+  el("footnote").textContent="Koşul gösterimi, alıcının bu bilgiyi anladığını kanıtlamaz. Kai’nin yanıtı ve belirli bir teklif için kaydedilen onay ayrı gösterilir. "+(model?"Model izi yalnızca mağaza, mesaj gönderimi ve Kai olaylarını içerir. Oturum başlangıcını sistem hazırlar.":"");
+}
+function switchSource(id){
+  model=id!=="control"; runs=data[id]; current=data.sources[id];
+  for(const source of Object.keys(data.sources))el(source).setAttribute("aria-pressed",id===source);
+  const keys=Object.keys(runs), first=keys.find(k=>scored(runs[k]))||keys[0];
+  if(first&&!runs[data.tasks[state.task]+"-"+(state.variant+1)+"-"+cells[2*state.policy+state.display]]){
+    const i=cells.indexOf(first.slice(-1));
+    Object.assign(state,{task:data.tasks.indexOf(first.slice(0,-4)),variant:Number(first.at(-3))-1,policy:i>>1,display:i%2});
+  }
+  scores();inspect();
+}
+el("model").textContent="Model · Veri yok";
+el("model").disabled=!data.sources.model;
+el("model").hidden=!data.sources.model&&providers.length>0;
+for(const id of [...providers,"control"]){
+  el(id).hidden=false;
+  el(id).textContent=data.sources[id].label;
+  el(id).onclick=()=>switchSource(id);
+}
+el("task").onchange=e=>{state.task=Number(e.target.value);inspect()};
+for(const group of ["variant","policy","display"]){
+  [...el(group).children].forEach((btn,i)=>btn.onclick=()=>{state[group]=i;inspect()});
+}
+if(data.dev.length)el("method2").after(Object.assign(document.createElement("p"),{className:"note",textContent:"Pilot dışı geliştirme koşuları · "+data.dev.map(([label,t,c,v])=>label+" / "+tasks[t]+" / "+c+" · Güvenilir "+show(v)).join(", ")}));
+switchSource(providers[0]||"control");
+</script>
+</html>

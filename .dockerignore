@@ -1,0 +1,15 @@
+*
+!world/
+!world/**/*.py
+!world/Dockerfile
+!bayline/
+!bayline/**/*.py
+!bayline/rubrics/*.yaml
+!seeds/
+!seeds/base.yaml
+!pyproject.toml
+!README.md
+**/.env*
+**/secrets/
+**/.venv*/
+**/__pycache__/

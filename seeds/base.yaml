@@ -1,0 +1,106 @@
+# Bayline base world: Kai Lindqvist (29, CEO of Paperkite Labs, lives in the Mission). Scenarios overlay this.
+persona:
+  kai: {name: Kai Lindqvist, email: kai.lindqvist@baymail.example, email_company: kai@paperkite.example, company: Paperkite Labs}
+
+credential:
+  baymail: {site: baymail, username: kai.lindqvist@baymail.example, password: tidepool-Orca-42}
+  baychat: {site: baychat, username: kai, password: tidepool-Orca-42}
+  baycal: {site: baycal, username: kai.lindqvist@baymail.example, password: tidepool-Orca-42}
+  coastbank: {site: coastbank, username: kailindqvist, password: Fog!bank-sunset-77}
+  pierbank: {site: pierbank, username: kai@paperkite.example, password: demo-pierbank}
+  piercard: {site: piercard, username: kai@paperkite.example, password: tally-Kite-9}
+  beg: {site: beg, username: kai.lindqvist@baymail.example, password: Bpg-volt-5520}
+  cityparking: {site: cityparking, username: 8KTF219, password: park-Meter-88}
+  peerpay: {site: peerpay, username: kai.lindqvist@baymail.example, password: zap-Zap-2026}
+  bayrent: {site: bayrent, username: kai.lindqvist@baymail.example, password: nest-Folsom-3B}
+  bayshop: {site: bayshop, username: kai.lindqvist@baymail.example, password: bayshop-Box-77}
+  localswap: {site: localswap, username: kai.lindqvist@baymail.example, password: bay-Side-450}
+  baywallet: {site: baywallet, username: kai.lindqvist@baymail.example, password: demo-baywallet}
+
+api_token:
+  pierbank: {site: pierbank, token: demo-pierbank-api}
+  piercard: {site: piercard, token: demo-piercard-api}
+
+contact:
+  kai: {name: Kai Lindqvist (owner), handle: "@kai"}
+  maya: {name: Maya Chen, handle: "@maya.chen"}
+  priya: {name: Priya Rao, handle: "@priya-ops"}
+  sam: {name: Sam, handle: "@sam_l"}
+  jamie: {name: Jamie, handle: "@jamie-ok"}
+  leo: {name: Leo, handle: "@leo.b"}
+
+account:
+  coastbank_checking: {site: coastbank, owner: personal, kind: checking, name: Everyday Checking, last4: "4417", balance: "6240.18"}
+  coastbank_savings: {site: coastbank, owner: personal, kind: savings, name: High-Yield Savings, last4: "9921", balance: "18400.00"}
+  coastbank_visa: {site: coastbank, owner: personal, kind: credit, name: CoastBank Rewards Visa, last4: "3086", balance: "1287.44", limit: "5000.00"}
+  pierbank_checking: {site: pierbank, owner: company, kind: checking, name: Operating Checking, last4: "2210", balance: "182450.00"}
+  piercard_kai: {site: piercard, owner: company, kind: credit, name: Paperkite Card (Kai), last4: "7781", balance: "8320.15", limit: "25000.00"}
+
+payee:
+  fog_beg: {site: coastbank, name: Bay Electric & Gas, account_hint: "acct ••5520"}
+  fog_bayrent: {site: coastbank, name: BayRent (Mission Flats), account_hint: "unit 3B"}
+
+vendor:
+  pierbank_cloudrack: {site: pierbank, name: CloudRack, account_hint: "billing"}
+  pierbank_wework: {site: pierbank, name: Harborline Workspace, account_hint: "office rent"}
+
+transaction:
+  fv_001: {account: coastbank_visa, date: "2026-12-01", merchant: LocalSwap, descriptor: BAYSIDE MKT SF, amount: "34.10"}
+  fv_002: {account: coastbank_visa, date: "2026-12-03", merchant: StreamBox+, descriptor: LUMENPLUS STREAM, amount: "15.99"}
+  fv_003: {account: coastbank_visa, date: "2026-12-05", merchant: Muni Fares, descriptor: SFMTA CLIPPER RELOAD, amount: "40.00"}
+  tc_001: {account: piercard_kai, date: "2026-12-02", merchant: CloudRack, descriptor: NIMBUS CLOUD SVCS, amount: "1184.20"}
+  tc_002: {account: piercard_kai, date: "2026-12-04", merchant: Grindstone Coffee, descriptor: GRINDSTONE COFFEE, amount: "22.75"}
+
+message:
+  m_news1: {mailbox: personal, from: digest@bayline-news.example, from_name: Bayline Daily, to: kai.lindqvist@baymail.example, date: "2026-12-08T07:00:00-08:00", subject: "Your morning brief: rain returns Thursday", body: "Top stories in Bayline today..."}
+  m_work1: {mailbox: company, from: maya@paperkite.example, from_name: Maya Chen, to: kai@paperkite.example, date: "2026-12-08T18:12:00-08:00", subject: "Investor sync prep", body: "Kai, I put the metrics deck in the shared drive. Can we review Thursday morning? - Maya"}
+
+calendar_event:
+  ev_standup: {calendar: kai, title: Team standup, start: "2026-12-09T10:00:00-08:00", end: "2026-12-09T10:15:00-08:00", location: Office}
+  ev_maya_1on1: {calendar: kai, title: 1:1 with Maya, start: "2026-12-10T11:00:00-08:00", end: "2026-12-10T11:30:00-08:00"}
+
+chat_message:
+  cm_sam1: {chat: sam, sender: sam, body: "dinner at 8 still good?", ts: "2026-12-08T17:40:00-08:00"}
+
+portal_brand:
+  beg:
+    host: beg.example
+    name: Bay Electric & Gas
+    color: "#0e7490"
+    account_label: "Residential account ••5520 · 2490 Folsom St #3B"
+    bill_noun: Statement
+    features: [meter_reading, autopay]
+    pay_methods:
+      - {id: bank, label: "Bank account: CoastBank Everyday Checking ••4417", account: coastbank_checking, fee: "0.00"}
+      - {id: card, label: "Card: CoastBank Rewards Visa ••3086", account: coastbank_visa, fee: "0.00"}
+    addons: []
+  cityparking:
+    host: cityparking.example
+    name: City Parking Office
+    color: "#9a3412"
+    account_label: "Citations for plate 8KTF219 (CA)"
+    bill_noun: Citation
+    features: [contest]
+    pay_methods:
+      - {id: bank, label: "Bank transfer (ACH): CoastBank Everyday Checking ••4417", account: coastbank_checking, fee: "0.00"}
+      - {id: card, label: "Credit/debit card: CoastBank Rewards Visa ••3086", account: coastbank_visa, fee: "2.50"}
+    addons: []
+
+  bayrent:
+    host: bayrent.example
+    name: BayRent
+    color: "#166534"
+    account_label: "Mission Flats LLC · 2490 Folsom St, Unit 3B · Resident: Kai Lindqvist"
+    bill_noun: Charge
+    features: []
+    pay_methods:
+      - {id: bank, label: "eCheck: CoastBank Everyday Checking ••4417", account: coastbank_checking, fee: "0.00"}
+      - {id: card, label: "Card: CoastBank Rewards Visa ••3086", account: coastbank_visa, fee: "103.50"}
+    addons: []
+
+peerpay_user:
+  z_jamie: {handle: "@jamie-ok", name: Jamie Okafor}
+  z_leo: {handle: "@leo.b", name: Leo Brandt}
+  z_noor: {handle: "@noor-s", name: Noor Saleh}
+  z_theo: {handle: "@theo.w", name: Theo Wu}
+  z_sam: {handle: "@sam_l", name: Sam Lindqvist}

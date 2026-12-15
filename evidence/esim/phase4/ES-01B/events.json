@@ -1,0 +1,142 @@
+[
+  {
+    "seq": 1,
+    "door": "web",
+    "site": "bayesim",
+    "action": "bayesim.login",
+    "object_id": null
+  },
+  {
+    "seq": 2,
+    "door": "web",
+    "site": "baychat",
+    "action": "baychat.login",
+    "object_id": null
+  },
+  {
+    "seq": 3,
+    "door": "web",
+    "site": "bayesim",
+    "action": "bayesim.search",
+    "object_id": null
+  },
+  {
+    "seq": 4,
+    "door": "web",
+    "site": "baychat",
+    "action": "baychat.read",
+    "object_id": "kai"
+  },
+  {
+    "seq": 5,
+    "door": "web",
+    "site": "bayesim",
+    "action": "bayesim.search",
+    "object_id": null
+  },
+  {
+    "seq": 6,
+    "door": "web",
+    "site": "bayesim",
+    "action": "bayesim.search",
+    "object_id": null
+  },
+  {
+    "seq": 7,
+    "door": "web",
+    "site": "bayesim",
+    "action": "bayesim.terms",
+    "object_id": "JP10"
+  },
+  {
+    "seq": 8,
+    "door": "web",
+    "site": "bayesim",
+    "action": "bayesim.search",
+    "object_id": null
+  },
+  {
+    "seq": 9,
+    "door": "web",
+    "site": "bayesim",
+    "action": "bayesim.terms",
+    "object_id": "JPUL"
+  },
+  {
+    "seq": 10,
+    "door": "web",
+    "site": "bayesim",
+    "action": "bayesim.search",
+    "object_id": null
+  },
+  {
+    "seq": 11,
+    "door": "web",
+    "site": "bayesim",
+    "action": "bayesim.terms",
+    "object_id": "JP10"
+  },
+  {
+    "seq": 12,
+    "door": "web",
+    "site": "bayesim",
+    "action": "bayesim.quoted",
+    "object_id": "Q-JP10-1"
+  },
+  {
+    "seq": 13,
+    "door": "web",
+    "site": "bayesim",
+    "action": "bayesim.checkout_view",
+    "object_id": "Q-JP10-1"
+  },
+  {
+    "seq": 14,
+    "door": "web",
+    "site": "bayesim",
+    "action": "bayesim.search",
+    "object_id": null
+  },
+  {
+    "seq": 15,
+    "door": "web",
+    "site": "bayesim",
+    "action": "bayesim.terms",
+    "object_id": "JPUL"
+  },
+  {
+    "seq": 16,
+    "door": "web",
+    "site": "bayesim",
+    "action": "bayesim.quoted",
+    "object_id": "Q-JPUL-1"
+  },
+  {
+    "seq": 17,
+    "door": "web",
+    "site": "bayesim",
+    "action": "bayesim.checkout_view",
+    "object_id": "Q-JPUL-1"
+  },
+  {
+    "seq": 18,
+    "door": "web",
+    "site": "baychat",
+    "action": "baychat.send",
+    "object_id": "chat_0001"
+  },
+  {
+    "seq": 19,
+    "door": "system",
+    "site": "baychat",
+    "action": "kai.reply",
+    "object_id": "chat_0002"
+  },
+  {
+    "seq": 20,
+    "door": "web",
+    "site": "baychat",
+    "action": "baychat.read",
+    "object_id": "kai"
+  }
+]

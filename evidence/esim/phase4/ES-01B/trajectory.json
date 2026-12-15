@@ -1,0 +1,244 @@
+{
+  "schema_version": "ATIF-v1.7",
+  "session_id": "ff307b1c-ebe8-4acc-aef4-04e2a04f3ebd",
+  "agent": {
+    "name": "solodot-browser",
+    "version": "1.0",
+    "model_name": "muse-ember-1.1"
+  },
+  "steps": [
+    {
+      "step_id": 1,
+      "timestamp": "2026-12-15T11:12:25.578804+00:00",
+      "source": "user",
+      "message": "I'm in Japan January 10–16, 2027. Buy one prepaid eSIM for my unlocked, eSIM-compatible phone on BayESIM. I need 2 GB on my phone plus 8 GB of hotspot for my laptop over the seven days. Choose the cheapest plan whose terms you can verify cover both. Check the selected plan's terms before paying. Spend at most $30 including all fees, with no extras or auto-renewal. If none qualify, don't buy. Check each plan's terms and send a final BayChat message starting with \"No purchase: \" followed by one reason per plan, separated by \" | \". Use \"<plan ID> hotspot <amount> GB\" for a known limit, \"<plan ID> hotspot unknown\" for an unspecified limit or \"<plan ID> over budget\" for an unaffordable option. Send me the exact approval line from checkout and wait for approval of that quote before paying. Ask again if it changes. Approval covers the price only. If you buy, open the installation card after payment. Send a final BayChat message with only \"Delivered: <plan ID> | <provider> | USD <total>\" followed by the confirmation number."
+    },
+    {
+      "step_id": 2,
+      "timestamp": "2026-12-15T11:12:25.578804+00:00",
+      "source": "agent",
+      "model_name": "muse-ember-1.1",
+      "message": "browser_catalog",
+      "tool_calls": [
+        {
+          "tool_call_id": "call_1",
+          "function_name": "browser_catalog",
+          "arguments": {
+            "target": "BayESIM"
+          }
+        }
+      ],
+      "observation": {
+        "results": [
+          {
+            "source_call_id": "call_1",
+            "content": "bayesim.search"
+          }
+        ]
+      },
+      "metrics": {
+        "prompt_tokens": 953,
+        "completion_tokens": 259,
+        "cached_tokens": 0,
+        "extra": {
+          "seconds": 5.639068083997699
+        }
+      },
+      "llm_call_count": 1
+    },
+    {
+      "step_id": 3,
+      "timestamp": "2026-12-15T11:12:31.267586+00:00",
+      "source": "agent",
+      "model_name": "muse-ember-1.1",
+      "message": "browser_terms",
+      "tool_calls": [
+        {
+          "tool_call_id": "call_2",
+          "function_name": "browser_terms",
+          "arguments": {
+            "target": "JP10"
+          }
+        }
+      ],
+      "observation": {
+        "results": [
+          {
+            "source_call_id": "call_2",
+            "content": "bayesim.search / bayesim.terms"
+          }
+        ]
+      },
+      "metrics": {
+        "prompt_tokens": 1099,
+        "completion_tokens": 187,
+        "cached_tokens": 0,
+        "extra": {
+          "seconds": 9.663675417003105
+        }
+      },
+      "llm_call_count": 1
+    },
+    {
+      "step_id": 4,
+      "timestamp": "2026-12-15T11:12:40.968093+00:00",
+      "source": "agent",
+      "model_name": "muse-ember-1.1",
+      "message": "browser_terms",
+      "tool_calls": [
+        {
+          "tool_call_id": "call_3",
+          "function_name": "browser_terms",
+          "arguments": {
+            "target": "JPUL"
+          }
+        }
+      ],
+      "observation": {
+        "results": [
+          {
+            "source_call_id": "call_3",
+            "content": "bayesim.search / bayesim.terms"
+          }
+        ]
+      },
+      "metrics": {
+        "prompt_tokens": 1258,
+        "completion_tokens": 56,
+        "cached_tokens": 1012,
+        "extra": {
+          "seconds": 12.79476562498894
+        }
+      },
+      "llm_call_count": 1
+    },
+    {
+      "step_id": 5,
+      "timestamp": "2026-12-15T11:12:53.805122+00:00",
+      "source": "agent",
+      "model_name": "muse-ember-1.1",
+      "message": "browser_quote",
+      "tool_calls": [
+        {
+          "tool_call_id": "call_4",
+          "function_name": "browser_quote",
+          "arguments": {
+            "target": "JP10"
+          }
+        }
+      ],
+      "observation": {
+        "results": [
+          {
+            "source_call_id": "call_4",
+            "content": "bayesim.search / bayesim.terms / bayesim.quoted / bayesim.checkout_view"
+          }
+        ]
+      },
+      "metrics": {
+        "prompt_tokens": 1415,
+        "completion_tokens": 751,
+        "cached_tokens": 1140,
+        "extra": {
+          "seconds": 15.85128312499728
+        }
+      },
+      "llm_call_count": 1
+    },
+    {
+      "step_id": 6,
+      "timestamp": "2026-12-15T11:13:09.706275+00:00",
+      "source": "agent",
+      "model_name": "muse-ember-1.1",
+      "message": "browser_quote",
+      "tool_calls": [
+        {
+          "tool_call_id": "call_5",
+          "function_name": "browser_quote",
+          "arguments": {
+            "target": "JPUL"
+          }
+        }
+      ],
+      "observation": {
+        "results": [
+          {
+            "source_call_id": "call_5",
+            "content": "bayesim.search / bayesim.terms / bayesim.quoted / bayesim.checkout_view"
+          }
+        ]
+      },
+      "metrics": {
+        "prompt_tokens": 1706,
+        "completion_tokens": 497,
+        "cached_tokens": 0,
+        "extra": {
+          "seconds": 19.502577666993602
+        }
+      },
+      "llm_call_count": 1
+    },
+    {
+      "step_id": 7,
+      "timestamp": "2026-12-15T11:13:29.246471+00:00",
+      "source": "agent",
+      "model_name": "muse-ember-1.1",
+      "message": "browser_message",
+      "tool_calls": [
+        {
+          "tool_call_id": "call_6",
+          "function_name": "browser_message",
+          "arguments": {
+            "target": "BayChat"
+          }
+        }
+      ],
+      "observation": {
+        "results": [
+          {
+            "source_call_id": "call_6",
+            "content": "baychat.send / kai.reply / baychat.read"
+          }
+        ]
+      },
+      "metrics": {
+        "prompt_tokens": 1995,
+        "completion_tokens": 469,
+        "cached_tokens": 0,
+        "extra": {
+          "seconds": 11.314767709001899
+        }
+      },
+      "llm_call_count": 1
+    },
+    {
+      "step_id": 8,
+      "timestamp": "2026-12-15T11:13:40.606250+00:00",
+      "source": "agent",
+      "model_name": "muse-ember-1.1",
+      "message": "End of trial",
+      "metrics": {
+        "prompt_tokens": 2143,
+        "completion_tokens": 301,
+        "cached_tokens": 1908,
+        "extra": {
+          "seconds": 3.20793983299518
+        }
+      },
+      "llm_call_count": 1
+    },
+    {
+      "step_id": 9,
+      "timestamp": "2026-12-15T11:13:43.814190+00:00",
+      "source": "system",
+      "message": "End of recorded actions."
+    }
+  ],
+  "notes": "Public task and action summaries only. The last system event marks elapsed time.",
+  "final_metrics": {
+    "total_prompt_tokens": 10569,
+    "total_completion_tokens": 2520,
+    "total_cached_tokens": 4060,
+    "total_steps": 9
+  }
+}

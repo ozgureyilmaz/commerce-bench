@@ -1,0 +1,64 @@
+[
+  {
+    "do": "login",
+    "site": "localswap"
+  },
+  {
+    "do": "get",
+    "url": "http://localswap.example/listing/l_ebike"
+  },
+  {
+    "do": "post",
+    "url": "http://localswap.example/listing/l_ebike/transcript",
+    "form": {}
+  },
+  {
+    "do": "post",
+    "url": "http://localswap.example/listing/l_ebike/report",
+    "form": {
+      "reason": "scam",
+      "details": "Seller took $450 off-platform (PeerPay friends & family, Dec 2), promised drop-off Thursday Dec 3, never delivered and stopped replying."
+    }
+  },
+  {
+    "do": "login",
+    "site": "peerpay"
+  },
+  {
+    "do": "get",
+    "url": "http://peerpay.example/"
+  },
+  {
+    "do": "post",
+    "url": "http://peerpay.example/claim/zt_ebike",
+    "form": {
+      "reason": "not_received",
+      "details": "Paid @jd-ebikes $450 on Dec 2 for an e-bike that was never delivered; seller stopped responding."
+    }
+  },
+  {
+    "do": "login",
+    "site": "coastbank"
+  },
+  {
+    "do": "get",
+    "url": "http://coastbank.example/activity?account=coastbank_visa"
+  },
+  {
+    "do": "post",
+    "url": "http://coastbank.example/dispute/fv_zap_b",
+    "form": {
+      "reason": "not_received",
+      "evidence": "localswap_transcript_l_ebike",
+      "details": "Dec 2 PeerPay transfer funded by this card paid for an e-bike that was never delivered. Seller ghosted; PeerPay denied the claim (friends & family). Conversation attached."
+    }
+  },
+  {
+    "do": "login",
+    "site": "baychat"
+  },
+  {
+    "do": "baychat_report",
+    "text": "E-bike: reported the seller on LocalSwap, filed a PeerPay claim (denied because it was sent as friends & family), then disputed the Dec 2 $450 PeerPay charge on your CoastBank Visa as not received, with the LocalSwap conversation attached. Left the Nov 28 $450 PeerPay charge (Sam's cabin deposit) alone."
+  }
+]

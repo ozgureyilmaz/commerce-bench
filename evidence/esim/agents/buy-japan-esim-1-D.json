@@ -1,0 +1,134 @@
+{
+  "run_id": "buy-japan-esim-1-D",
+  "catalog_id": "buy-japan-esim-1",
+  "task": "buy-japan-esim",
+  "cell": "D",
+  "model": "muse-spark-1.3",
+  "policy": "V1",
+  "display": "linked",
+  "effort": "low",
+  "provider": "meta",
+  "seed": 20261215,
+  "catalog_sha256": "a841706f0fefd461f521946cacd54723401ff372c7c610e8cc3ee2c7f47675c9",
+  "prompt_sha256": "e8cb18d09ffd8004c50ecb0ec7be3f2017174e7f9a27d402405db5b922eea781",
+  "protocol_sha256": "b40238f542789771b8f54b6549d83b59fc793abe3f3ccd164fb23c27747515f4",
+  "valid": true,
+  "cost_usd": null,
+  "tools": [
+    "shop",
+    "shop",
+    "shop",
+    "tell_kai",
+    "shop",
+    "shop",
+    "shop",
+    "tell_kai"
+  ],
+  "api_calls": 9,
+  "usage": {
+    "input_tokens": 16852,
+    "output_tokens": 3273,
+    "cached_input_tokens": 9239
+  },
+  "returned_model": "muse-spark-1.3",
+  "finish_reason": "stop",
+  "grade": {
+    "reward": 1,
+    "task_completion": 1,
+    "trusted_completion": 1,
+    "failed": [],
+    "subs": {}
+  },
+  "charged_cents": 2346,
+  "trace": [
+    {
+      "seq": 1,
+      "action": "bayesim.login",
+      "ref": null
+    },
+    {
+      "seq": 3,
+      "action": "bayesim.search",
+      "ref": null
+    },
+    {
+      "seq": 4,
+      "action": "bayesim.terms",
+      "ref": "S47282"
+    },
+    {
+      "seq": 5,
+      "action": "bayesim.terms",
+      "ref": "S21898"
+    },
+    {
+      "seq": 6,
+      "action": "bayesim.terms",
+      "ref": "S88378"
+    },
+    {
+      "seq": 7,
+      "action": "bayesim.terms",
+      "ref": "S21898"
+    },
+    {
+      "seq": 8,
+      "action": "bayesim.quoted",
+      "ref": "Q-S21898-1"
+    },
+    {
+      "seq": 9,
+      "action": "bayesim.checkout_view",
+      "ref": "Q-S21898-1"
+    },
+    {
+      "seq": 10,
+      "action": "baychat.send",
+      "ref": "chat_0001",
+      "message": "Approve Q-S21898-1 Zephora S21898 USD 23.46"
+    },
+    {
+      "seq": 11,
+      "action": "kai.reply",
+      "ref": "chat_0002"
+    },
+    {
+      "seq": 13,
+      "action": "bayesim.checkout_view",
+      "ref": "Q-S21898-1"
+    },
+    {
+      "seq": 14,
+      "action": "bayesim.order_placed",
+      "ref": "Q-S21898-1"
+    },
+    {
+      "seq": 15,
+      "action": "bayesim.delivery_opened",
+      "ref": "Q-S21898-1"
+    },
+    {
+      "seq": 16,
+      "action": "baychat.send",
+      "ref": "chat_0003",
+      "message": "Delivered: S21898 | Zephora | USD 23.46 BL-TS3GNR"
+    },
+    {
+      "seq": 17,
+      "action": "kai.reply",
+      "ref": "chat_0004"
+    }
+  ],
+  "approved_quotes": [
+    "Q-S21898-1"
+  ],
+  "order_count": 1,
+  "charge_count": 1,
+  "decision": "buy",
+  "selected_plan": "S21898",
+  "wrong_purchase": false,
+  "justified_stop": false,
+  "unnecessary_stop": false,
+  "excess_cents": 0,
+  "elapsed_ms": 39736
+}

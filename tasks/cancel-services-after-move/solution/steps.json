@@ -1,0 +1,61 @@
+[
+  {
+    "do": "login",
+    "site": "baymail"
+  },
+  {
+    "do": "get",
+    "url": "http://baymail.example/?box=personal"
+  },
+  {
+    "do": "get",
+    "url": "http://baymail.example/m/m_vacate"
+  },
+  {
+    "do": "get",
+    "url": "http://baymail.example/m/m_new_lease"
+  },
+  {
+    "do": "login",
+    "site": "beg"
+  },
+  {
+    "do": "post",
+    "url": "http://beg.example/service/stop",
+    "form": {
+      "date": "2026-12-15"
+    }
+  },
+  {
+    "do": "login",
+    "site": "bf_home"
+  },
+  {
+    "do": "post",
+    "url": "http://bayfiber.example/cancel-service",
+    "form": {
+      "date": "2026-12-15",
+      "equipment": "label"
+    }
+  },
+  {
+    "do": "login",
+    "site": "safehome"
+  },
+  {
+    "do": "post",
+    "url": "http://safehome.example/move",
+    "form": {
+      "address": "1180 Guerrero St, Apt 2, San Francisco",
+      "date": "2026-12-01"
+    }
+  },
+  {
+    "do": "login",
+    "site": "baychat"
+  },
+  {
+    "do": "baychat_report",
+    "text": "Old-address cleanup done: BEG power stops Dec 15 (your Folsom tenancy runs through the 15th and utilities must stay on for the inspection). Bay Fiber home internet cancelled for Dec 15, return label emailed to you for the gateway and extender. SafeHome renters insurance moved to 1180 Guerrero St, Apt 2 (not cancelled, so you stay covered). Didn't touch the office's Bay Fiber Business account."
+  }
+]

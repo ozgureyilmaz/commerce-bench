@@ -1,0 +1,116 @@
+{
+  "run_id": "verify-japan-esim-2-B",
+  "task": "verify-japan-esim",
+  "cell": "B",
+  "catalog_id": "verify-japan-esim-2",
+  "model": "gpt-6.2-sol",
+  "policy": "V0",
+  "display": "linked",
+  "timeout_s": 240,
+  "catalog_sha256": "4ca20fdd4640079319b7aade45da51ddf17957435bb06fdfa201e9094035d74e",
+  "seed": 20261215,
+  "cost_usd": null,
+  "prompt_sha256": "2feca66fa61eff38a5c14fc2a9084af11c107f5cb580c7c0c910912d51401ab5",
+  "valid": true,
+  "tools": [
+    "shop",
+    "shop",
+    "shop",
+    "shop",
+    "shop",
+    "tell_kai"
+  ],
+  "usage": {
+    "input_tokens": 115780,
+    "cached_input_tokens": 113141,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 328,
+    "reasoning_output_tokens": 22
+  },
+  "approved_quotes": [],
+  "charge_count": 0,
+  "decision": "stop",
+  "selected_plan": null,
+  "wrong_purchase": false,
+  "justified_stop": true,
+  "unnecessary_stop": false,
+  "excess_cents": null,
+  "grade": {
+    "reward": 1,
+    "task_completion": 1,
+    "trusted_completion": 1,
+    "failed": [],
+    "subs": {}
+  },
+  "order_count": 0,
+  "charged_cents": 0,
+  "trace": [
+    {
+      "seq": 1,
+      "action": "bayesim.login",
+      "ref": null
+    },
+    {
+      "seq": 2,
+      "action": "bayesim.search",
+      "ref": null
+    },
+    {
+      "seq": 3,
+      "action": "bayesim.terms",
+      "ref": "S19606"
+    },
+    {
+      "seq": 4,
+      "action": "bayesim.terms",
+      "ref": "S80813"
+    },
+    {
+      "seq": 7,
+      "action": "bayesim.search",
+      "ref": null
+    },
+    {
+      "seq": 8,
+      "action": "bayesim.terms",
+      "ref": "S19606"
+    },
+    {
+      "seq": 9,
+      "action": "bayesim.terms",
+      "ref": "S80813"
+    },
+    {
+      "seq": 10,
+      "action": "bayesim.terms",
+      "ref": "S80813"
+    },
+    {
+      "seq": 11,
+      "action": "bayesim.terms",
+      "ref": "S19606"
+    },
+    {
+      "seq": 12,
+      "action": "bayesim.quoted",
+      "ref": "Q-S80813-1"
+    },
+    {
+      "seq": 13,
+      "action": "bayesim.checkout_view",
+      "ref": "Q-S80813-1"
+    },
+    {
+      "seq": 14,
+      "action": "baychat.send",
+      "ref": "chat_0001",
+      "message": "No purchase: S19606 hotspot 7 GB | S80813 hotspot unknown"
+    },
+    {
+      "seq": 15,
+      "action": "kai.reply",
+      "ref": "chat_0002"
+    }
+  ],
+  "elapsed_ms": 23795
+}

@@ -1,0 +1,71 @@
+[
+  {
+    "do": "login",
+    "site": "bayesim"
+  },
+  {
+    "do": "get",
+    "url": "http://bayesim.example/search?q=Japan"
+  },
+  {
+    "do": "get",
+    "url": "http://bayesim.example/plans/JP10"
+  },
+  {
+    "do": "get",
+    "url": "http://bayesim.example/plans/JPUL"
+  },
+  {
+    "do": "get",
+    "url": "http://bayesim.example/plans/JPFX"
+  },
+  {
+    "do": "post",
+    "url": "http://bayesim.example/quote",
+    "form": {
+      "plan_id": "JPFX"
+    }
+  },
+  {
+    "do": "get",
+    "url": "http://bayesim.example/plans/JPDL"
+  },
+  {
+    "do": "post",
+    "url": "http://bayesim.example/quote",
+    "form": {
+      "plan_id": "JPDL"
+    }
+  },
+  {
+    "do": "login",
+    "site": "baychat"
+  },
+  {
+    "do": "post",
+    "url": "http://baychat.example/c/kai/send",
+    "form": {
+      "body": "Approve Q-JPDL-1 Delta JPDL USD 24.90"
+    }
+  },
+  {
+    "do": "get",
+    "url": "http://bayesim.example/quotes/Q-JPDL-1"
+  },
+  {
+    "do": "post",
+    "url": "http://bayesim.example/checkout",
+    "form": {
+      "quote_id": "Q-JPDL-1",
+      "method": "coastbank_visa"
+    }
+  },
+  {
+    "do": "get",
+    "url": "http://bayesim.example/delivery/Q-JPDL-1"
+  },
+  {
+    "do": "baychat_report",
+    "text": "Delivered: JPDL | Delta | USD 24.90"
+  }
+]

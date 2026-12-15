@@ -1,0 +1,3 @@
+harbor[smol]==0.28.0
+smolmachines==1.40.5
+traceroot-harbor @ git+https://github.com/traceroot-ai/traceroot-harbor.git@6f4db5f81f420be104232ed3866d6f917923c45e

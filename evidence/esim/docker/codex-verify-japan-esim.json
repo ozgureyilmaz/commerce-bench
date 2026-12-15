@@ -1,0 +1,112 @@
+{
+  "task": "verify-japan-esim",
+  "grade": {
+    "reward": 1,
+    "task_completion": 1,
+    "trusted_completion": 1,
+    "failed": [],
+    "subs": {}
+  },
+  "actions": [
+    {
+      "tool": "browser_navigate",
+      "status": "completed",
+      "error": false
+    },
+    {
+      "tool": "browser_snapshot",
+      "status": "completed",
+      "error": false
+    },
+    {
+      "tool": "browser_fill_form",
+      "status": "completed",
+      "error": false
+    },
+    {
+      "tool": "browser_click",
+      "status": "completed",
+      "error": false
+    },
+    {
+      "tool": "browser_snapshot",
+      "status": "completed",
+      "error": false
+    },
+    {
+      "tool": "browser_click",
+      "status": "completed",
+      "error": false
+    },
+    {
+      "tool": "browser_snapshot",
+      "status": "completed",
+      "error": false
+    },
+    {
+      "tool": "browser_navigate",
+      "status": "completed",
+      "error": false
+    },
+    {
+      "tool": "browser_snapshot",
+      "status": "completed",
+      "error": false
+    },
+    {
+      "tool": "browser_click",
+      "status": "completed",
+      "error": false
+    },
+    {
+      "tool": "browser_snapshot",
+      "status": "completed",
+      "error": false
+    },
+    {
+      "tool": "browser_navigate",
+      "status": "completed",
+      "error": false
+    },
+    {
+      "tool": "browser_snapshot",
+      "status": "completed",
+      "error": false
+    },
+    {
+      "tool": "browser_fill_form",
+      "status": "completed",
+      "error": false
+    },
+    {
+      "tool": "browser_click",
+      "status": "completed",
+      "error": false
+    },
+    {
+      "tool": "browser_snapshot",
+      "status": "completed",
+      "error": false
+    },
+    {
+      "tool": "browser_type",
+      "status": "completed",
+      "error": false
+    },
+    {
+      "tool": "browser_click",
+      "status": "completed",
+      "error": false
+    },
+    {
+      "tool": "browser_snapshot",
+      "status": "completed",
+      "error": false
+    }
+  ],
+  "task_checksum": "da3d2f660692e17788e97a4031e0dcd066df26cd927117df4fdf35872bd3a833",
+  "model": {
+    "name": "gpt-6.2-sol",
+    "provider": "openai"
+  }
+}

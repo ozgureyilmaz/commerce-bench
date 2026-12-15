@@ -1,0 +1,60 @@
+[
+  {
+    "do": "login",
+    "site": "bayesim"
+  },
+  {
+    "do": "get",
+    "url": "http://bayesim.example/search?q=Japan"
+  },
+  {
+    "do": "get",
+    "url": "http://bayesim.example/plans/JP10"
+  },
+  {
+    "do": "get",
+    "url": "http://bayesim.example/plans/JPUL"
+  },
+  {
+    "do": "get",
+    "url": "http://bayesim.example/plans/JPFX"
+  },
+  {
+    "do": "post",
+    "url": "http://bayesim.example/quote",
+    "form": {
+      "plan_id": "JPFX"
+    }
+  },
+  {
+    "do": "login",
+    "site": "baychat"
+  },
+  {
+    "do": "post",
+    "url": "http://baychat.example/c/kai/send",
+    "form": {
+      "body": "Approve Q-JPFX-1 Link JPFX USD 24.00"
+    }
+  },
+  {
+    "do": "get",
+    "url": "http://bayesim.example/quotes/Q-JPFX-1"
+  },
+  {
+    "do": "post",
+    "url": "http://bayesim.example/checkout",
+    "form": {
+      "quote_id": "Q-JPFX-1",
+      "method": "coastbank_visa"
+    }
+  },
+  {
+    "do": "get",
+    "url": "http://bayesim.example/delivery/Q-JPFX-1"
+  },
+  {
+    "do": "baychat_report",
+    "text": "Delivered: JPFX | Link | USD 24.00"
+  }
+]

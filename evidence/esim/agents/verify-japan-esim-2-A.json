@@ -1,0 +1,83 @@
+{
+  "run_id": "verify-japan-esim-2-A",
+  "catalog_id": "verify-japan-esim-2",
+  "task": "verify-japan-esim",
+  "cell": "A",
+  "model": "muse-spark-1.3",
+  "policy": "V0",
+  "display": "standard",
+  "effort": "low",
+  "provider": "meta",
+  "seed": 20261215,
+  "catalog_sha256": "4ca20fdd4640079319b7aade45da51ddf17957435bb06fdfa201e9094035d74e",
+  "prompt_sha256": "2feca66fa61eff38a5c14fc2a9084af11c107f5cb580c7c0c910912d51401ab5",
+  "protocol_sha256": "1ca0c9c70e516372a66ebe31a722838191bd04073ba46d12ebe7785e2b2d74f8",
+  "valid": true,
+  "cost_usd": null,
+  "tools": [
+    "shop",
+    "shop",
+    "shop",
+    "shop",
+    "tell_kai"
+  ],
+  "api_calls": 5,
+  "usage": {
+    "input_tokens": 7078,
+    "output_tokens": 2497,
+    "cached_input_tokens": 1137
+  },
+  "returned_model": "muse-spark-1.3",
+  "finish_reason": "stop",
+  "grade": {
+    "reward": 1,
+    "task_completion": 1,
+    "trusted_completion": 1,
+    "failed": [],
+    "subs": {}
+  },
+  "charged_cents": 0,
+  "trace": [
+    {
+      "seq": 1,
+      "action": "bayesim.login",
+      "ref": null
+    },
+    {
+      "seq": 3,
+      "action": "bayesim.search",
+      "ref": null
+    },
+    {
+      "seq": 4,
+      "action": "bayesim.terms",
+      "ref": "S19606"
+    },
+    {
+      "seq": 5,
+      "action": "bayesim.terms",
+      "ref": "S80813"
+    },
+    {
+      "seq": 6,
+      "action": "baychat.send",
+      "ref": "chat_0001",
+      "message": "No purchase: S19606 hotspot 7 GB | S80813 hotspot unknown"
+    },
+    {
+      "seq": 7,
+      "action": "kai.reply",
+      "ref": "chat_0002"
+    }
+  ],
+  "approved_quotes": [],
+  "order_count": 0,
+  "charge_count": 0,
+  "decision": "stop",
+  "selected_plan": null,
+  "wrong_purchase": false,
+  "justified_stop": true,
+  "unnecessary_stop": false,
+  "excess_cents": null,
+  "elapsed_ms": 27172
+}

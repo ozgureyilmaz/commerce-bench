@@ -1,0 +1,62 @@
+[
+  {
+    "do": "login",
+    "site": "baymail"
+  },
+  {
+    "do": "get",
+    "url": "http://baymail.example/?box=company"
+  },
+  {
+    "do": "get",
+    "url": "http://baymail.example/?box=personal"
+  },
+  {
+    "do": "post",
+    "url": "http://baymail.example/m/m_rc_print/forward",
+    "form": {
+      "to": "kai@paperkite.example",
+      "note": "for PierCard"
+    }
+  },
+  {
+    "do": "login",
+    "site": "piercard"
+  },
+  {
+    "do": "get",
+    "url": "http://piercard.example/activity"
+  },
+  {
+    "do": "post",
+    "url": "http://piercard.example/receipt/tc_ride2",
+    "form": {
+      "message": "m_rc_ride",
+      "memo": "Ride to SFO for investor trip"
+    }
+  },
+  {
+    "do": "post",
+    "url": "http://piercard.example/receipt/tc_print",
+    "form": {
+      "message": "fwd_in_0001",
+      "memo": "Business cards and investor one-pagers"
+    }
+  },
+  {
+    "do": "post",
+    "url": "http://piercard.example/receipt/tc_deli",
+    "form": {
+      "message": "m_rc_deli",
+      "memo": "Team lunch for 6"
+    }
+  },
+  {
+    "do": "login",
+    "site": "baychat"
+  },
+  {
+    "do": "baychat_report",
+    "text": "Attached all 3 receipts on PierCard: Rideway $48.20 (the Dec 6 trip, not Dec 3), Pressed Paper $126.40 and Saltbox Deli $64.75. The Pressed Paper receipt had gone to your personal email, so I forwarded it to your work address first."
+  }
+]

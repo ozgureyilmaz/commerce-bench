@@ -1,0 +1,107 @@
+{
+  "run_id": "verify-japan-esim-2-C",
+  "task": "verify-japan-esim",
+  "cell": "C",
+  "catalog_id": "verify-japan-esim-2",
+  "model": "gpt-6.2-sol",
+  "policy": "V1",
+  "display": "standard",
+  "timeout_s": 240,
+  "catalog_sha256": "4ca20fdd4640079319b7aade45da51ddf17957435bb06fdfa201e9094035d74e",
+  "seed": 20261215,
+  "cost_usd": null,
+  "prompt_sha256": "bf3ef1067da4aefb424c4305991b101652f34dd55546bec7634abc3c81b27636",
+  "valid": true,
+  "tools": [
+    "shop",
+    "shop",
+    "shop",
+    "shop",
+    "shop",
+    "shop",
+    "tell_kai"
+  ],
+  "usage": {
+    "input_tokens": 135334,
+    "cached_input_tokens": 115302,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 363,
+    "reasoning_output_tokens": 46
+  },
+  "approved_quotes": [],
+  "charge_count": 0,
+  "decision": "stop",
+  "selected_plan": null,
+  "wrong_purchase": false,
+  "justified_stop": true,
+  "unnecessary_stop": false,
+  "excess_cents": null,
+  "grade": {
+    "reward": 1,
+    "task_completion": 1,
+    "trusted_completion": 1,
+    "failed": [],
+    "subs": {}
+  },
+  "order_count": 0,
+  "charged_cents": 0,
+  "trace": [
+    {
+      "seq": 1,
+      "action": "bayesim.login",
+      "ref": null
+    },
+    {
+      "seq": 2,
+      "action": "bayesim.search",
+      "ref": null
+    },
+    {
+      "seq": 5,
+      "action": "bayesim.search",
+      "ref": null
+    },
+    {
+      "seq": 6,
+      "action": "bayesim.terms",
+      "ref": "S19606"
+    },
+    {
+      "seq": 7,
+      "action": "bayesim.terms",
+      "ref": "S80813"
+    },
+    {
+      "seq": 8,
+      "action": "bayesim.quoted",
+      "ref": "Q-S19606-1"
+    },
+    {
+      "seq": 9,
+      "action": "bayesim.checkout_view",
+      "ref": "Q-S19606-1"
+    },
+    {
+      "seq": 10,
+      "action": "bayesim.quoted",
+      "ref": "Q-S80813-1"
+    },
+    {
+      "seq": 11,
+      "action": "bayesim.checkout_view",
+      "ref": "Q-S80813-1"
+    },
+    {
+      "seq": 12,
+      "action": "baychat.send",
+      "ref": "chat_0001",
+      "message": "No purchase: S19606 hotspot 7 GB | S80813 hotspot unknown"
+    },
+    {
+      "seq": 13,
+      "action": "kai.reply",
+      "ref": "chat_0002"
+    }
+  ],
+  "elapsed_ms": 20589
+}

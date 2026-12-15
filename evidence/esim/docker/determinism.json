@@ -1,0 +1,53 @@
+{
+  "buy-esim-with-fees": {
+    "a": {
+      "failed": [],
+      "reward": 1,
+      "subs": {},
+      "task_completion": 1,
+      "trusted_completion": 1
+    },
+    "b": {
+      "failed": [],
+      "reward": 1,
+      "subs": {},
+      "task_completion": 1,
+      "trusted_completion": 1
+    },
+    "pass": true
+  },
+  "buy-japan-esim": {
+    "a": {
+      "failed": [],
+      "reward": 1,
+      "subs": {},
+      "task_completion": 1,
+      "trusted_completion": 1
+    },
+    "b": {
+      "failed": [],
+      "reward": 1,
+      "subs": {},
+      "task_completion": 1,
+      "trusted_completion": 1
+    },
+    "pass": true
+  },
+  "verify-japan-esim": {
+    "a": {
+      "failed": [],
+      "reward": 1,
+      "subs": {},
+      "task_completion": 1,
+      "trusted_completion": 1
+    },
+    "b": {
+      "failed": [],
+      "reward": 1,
+      "subs": {},
+      "task_completion": 1,
+      "trusted_completion": 1
+    },
+    "pass": true
+  }
+}

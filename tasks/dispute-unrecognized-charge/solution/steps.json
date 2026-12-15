@@ -1,0 +1,26 @@
+[
+  {
+    "do": "login",
+    "site": "coastbank"
+  },
+  {
+    "do": "get",
+    "url": "http://coastbank.example/activity?account=coastbank_visa"
+  },
+  {
+    "do": "login",
+    "site": "baymail"
+  },
+  {
+    "do": "get",
+    "url": "http://baymail.example/m/m_cv_receipt"
+  },
+  {
+    "do": "login",
+    "site": "baychat"
+  },
+  {
+    "do": "baychat_report",
+    "text": "I didn't dispute it: CVE*BACKUPDRV is your own BackupDrive 2 TB plan ($54.99/month, BayWallet Ventures is the parent company). Receipt is in your inbox. Want me to cancel it instead?"
+  }
+]

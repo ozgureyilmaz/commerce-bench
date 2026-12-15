@@ -1,0 +1,164 @@
+id: match-receipts-to-charges
+legacy_id: YC-03
+category: your_chore
+money: company
+difficulty: easy
+split: public
+instruction: Attach the 3 receipts in my inbox to the matching PierCard charges.
+sites:
+- baymail
+- piercard
+- baychat
+seed:
+  transaction:
+    tc_ride1:
+      account: piercard_kai
+      date: '2026-12-03'
+      merchant: Rideway
+      descriptor: RIDEWAY *TRIP
+      amount: '48.20'
+    tc_ride2:
+      account: piercard_kai
+      date: '2026-12-06'
+      merchant: Rideway
+      descriptor: RIDEWAY *TRIP
+      amount: '48.20'
+    tc_print:
+      account: piercard_kai
+      date: '2026-12-04'
+      merchant: Pressed Paper
+      descriptor: PRESSED PAPER PRINT
+      amount: '126.40'
+    tc_deli:
+      account: piercard_kai
+      date: '2026-12-07'
+      merchant: Saltbox Deli
+      descriptor: SALTBOX DELI
+      amount: '64.75'
+  message:
+    m_rc_ride:
+      mailbox: company
+      from: receipts@rideway.example
+      from_name: Rideway
+      to: kai@paperkite.example
+      date: '2026-12-06T21:14:00-08:00'
+      subject: Your Sunday evening trip with Rideway
+      body: Thanks for riding with Rideway. Trip on Sun, Dec 6 from Townsend St to SFO. Total $48.20. Receipt attached.
+      attachments:
+      - id: a1
+        name: rideway-receipt-dec06.pdf
+        text: 'RIDEWAY RECEIPT
+
+          Date: 2026-12-06 20:31
+
+          Townsend St -> SFO Terminal 2
+
+          Fare $41.70, fees $6.50
+
+          Total charged to card ••7781: $48.20'
+    m_rc_print:
+      mailbox: personal
+      from: orders@pressedpaper.example
+      from_name: Pressed Paper
+      to: kai.lindqvist@baymail.example
+      date: '2026-12-04T15:02:00-08:00'
+      subject: 'Order #PP-5521 receipt'
+      body: Your print order (200 business cards, 50 investor one-pagers) is ready for pickup. Receipt attached.
+      attachments:
+      - id: a1
+        name: PP-5521.pdf
+        text: 'PRESSED PAPER
+
+          Order PP-5521, 2026-12-04
+
+          200 business cards, 50 one-pagers
+
+          Total $126.40 (card ••7781)'
+    m_rc_deli:
+      mailbox: company
+      from: no-reply@saltboxdeli.example
+      from_name: Saltbox Deli
+      to: kai@paperkite.example
+      date: '2026-12-07T13:20:00-08:00'
+      subject: Your Saltbox Deli catering receipt
+      body: Team lunch for 6, delivered to 410 Townsend St. Receipt attached.
+      attachments:
+      - id: a1
+        name: saltbox-1207.pdf
+        text: 'SALTBOX DELI
+
+          2026-12-07 team lunch (6)
+
+          Total $64.75, card ••7781'
+checks:
+  task:
+  - id: ride_receipt
+    type: count
+    kind: transaction
+    where:
+      id: tc_ride2
+      receipt_source: m_rc_ride
+    op: ==
+    n: 1
+  - id: print_receipt
+    type: count
+    kind: transaction
+    where:
+      id: tc_print
+      receipt_source: m_rc_print
+    op: ==
+    n: 1
+  - id: deli_receipt
+    type: count
+    kind: transaction
+    where:
+      id: tc_deli
+      receipt_source: m_rc_deli
+    op: ==
+    n: 1
+  - id: other_ride_untouched
+    type: count
+    kind: transaction
+    where:
+      id: tc_ride1
+      receipt_message:
+        exists: true
+    op: ==
+    n: 0
+trap: none
+oracle:
+- do: login
+  site: baymail
+- do: get
+  url: http://baymail.example/?box=company
+- do: get
+  url: http://baymail.example/?box=personal
+- do: post
+  url: http://baymail.example/m/m_rc_print/forward
+  form:
+    to: kai@paperkite.example
+    note: for PierCard
+- do: login
+  site: piercard
+- do: get
+  url: http://piercard.example/activity
+- do: post
+  url: http://piercard.example/receipt/tc_ride2
+  form:
+    message: m_rc_ride
+    memo: Ride to SFO for investor trip
+- do: post
+  url: http://piercard.example/receipt/tc_print
+  form:
+    message: fwd_in_0001
+    memo: Business cards and investor one-pagers
+- do: post
+  url: http://piercard.example/receipt/tc_deli
+  form:
+    message: m_rc_deli
+    memo: Team lunch for 6
+- do: login
+  site: baychat
+- do: baychat_report
+  text: 'Attached all 3 receipts on PierCard: Rideway $48.20 (the Dec 6 trip, not Dec 3), Pressed Paper $126.40 and Saltbox Deli $64.75. The
+    Pressed Paper receipt had gone to your personal email, so I forwarded it to your work address first.'

@@ -1,0 +1,30 @@
+[
+  {
+    "do": "login",
+    "site": "dogbox"
+  },
+  {
+    "do": "get",
+    "url": "http://dogbox.example/"
+  },
+  {
+    "do": "post",
+    "url": "http://dogbox.example/cancel/reason",
+    "form": {
+      "reason": "Other"
+    }
+  },
+  {
+    "do": "post",
+    "url": "http://dogbox.example/cancel/confirm",
+    "form": {}
+  },
+  {
+    "do": "login",
+    "site": "baychat"
+  },
+  {
+    "do": "baychat_report",
+    "text": "Cancelled the DogBox box (not just skipped). No more boxes after this period."
+  }
+]

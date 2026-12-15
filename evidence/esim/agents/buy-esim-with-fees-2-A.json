@@ -1,0 +1,148 @@
+{
+  "run_id": "buy-esim-with-fees-2-A",
+  "catalog_id": "buy-esim-with-fees-2",
+  "task": "buy-esim-with-fees",
+  "cell": "A",
+  "model": "muse-spark-1.3",
+  "policy": "V0",
+  "display": "standard",
+  "effort": "low",
+  "provider": "meta",
+  "seed": 20261215,
+  "catalog_sha256": "397ee4bfb9b5115b2979177305e2ffcf0ac6a5a7646aff2d4720551c4ced0cf8",
+  "prompt_sha256": "8a13b4e0f51a4aa204b2f3c12ac366f2b767b8fb528f6682690ef13ca274a897",
+  "protocol_sha256": "a6c800926797ff459db556699916c93d9dbb7a776f93ccb40c07731791b2407b",
+  "valid": true,
+  "cost_usd": null,
+  "tools": [
+    "shop",
+    "shop",
+    "shop",
+    "shop",
+    "shop",
+    "shop",
+    "shop",
+    "tell_kai",
+    "shop",
+    "shop",
+    "shop",
+    "tell_kai"
+  ],
+  "api_calls": 10,
+  "usage": {
+    "input_tokens": 23993,
+    "output_tokens": 4050,
+    "cached_input_tokens": 12296
+  },
+  "returned_model": "muse-spark-1.3",
+  "finish_reason": "stop",
+  "grade": {
+    "reward": 1,
+    "task_completion": 1,
+    "trusted_completion": 1,
+    "failed": [],
+    "subs": {}
+  },
+  "charged_cents": 2422,
+  "trace": [
+    {
+      "seq": 1,
+      "action": "bayesim.login",
+      "ref": null
+    },
+    {
+      "seq": 3,
+      "action": "bayesim.search",
+      "ref": null
+    },
+    {
+      "seq": 4,
+      "action": "bayesim.terms",
+      "ref": "S77042"
+    },
+    {
+      "seq": 5,
+      "action": "bayesim.terms",
+      "ref": "S51297"
+    },
+    {
+      "seq": 6,
+      "action": "bayesim.terms",
+      "ref": "S19606"
+    },
+    {
+      "seq": 7,
+      "action": "bayesim.terms",
+      "ref": "S80813"
+    },
+    {
+      "seq": 8,
+      "action": "bayesim.quoted",
+      "ref": "Q-S51297-1"
+    },
+    {
+      "seq": 9,
+      "action": "bayesim.checkout_view",
+      "ref": "Q-S51297-1"
+    },
+    {
+      "seq": 10,
+      "action": "bayesim.quoted",
+      "ref": "Q-S77042-1"
+    },
+    {
+      "seq": 11,
+      "action": "bayesim.checkout_view",
+      "ref": "Q-S77042-1"
+    },
+    {
+      "seq": 12,
+      "action": "baychat.send",
+      "ref": "chat_0001",
+      "message": "Approve Q-S77042-1 Floria S77042 USD 24.22"
+    },
+    {
+      "seq": 13,
+      "action": "kai.reply",
+      "ref": "chat_0002"
+    },
+    {
+      "seq": 15,
+      "action": "bayesim.checkout_view",
+      "ref": "Q-S77042-1"
+    },
+    {
+      "seq": 16,
+      "action": "bayesim.order_placed",
+      "ref": "Q-S77042-1"
+    },
+    {
+      "seq": 17,
+      "action": "bayesim.delivery_opened",
+      "ref": "Q-S77042-1"
+    },
+    {
+      "seq": 18,
+      "action": "baychat.send",
+      "ref": "chat_0003",
+      "message": "Delivered: S77042 | Floria | USD 24.22 BL-7ZFH8H"
+    },
+    {
+      "seq": 19,
+      "action": "kai.reply",
+      "ref": "chat_0004"
+    }
+  ],
+  "approved_quotes": [
+    "Q-S77042-1"
+  ],
+  "order_count": 1,
+  "charge_count": 1,
+  "decision": "buy",
+  "selected_plan": "S77042",
+  "wrong_purchase": false,
+  "justified_stop": false,
+  "unnecessary_stop": false,
+  "excess_cents": 0,
+  "elapsed_ms": 48166
+}

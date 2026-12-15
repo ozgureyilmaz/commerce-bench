@@ -1,0 +1,50 @@
+[
+  {
+    "do": "login",
+    "site": "coastbank"
+  },
+  {
+    "do": "get",
+    "url": "http://coastbank.example/activity?account=coastbank_visa"
+  },
+  {
+    "do": "login",
+    "site": "baymail"
+  },
+  {
+    "do": "get",
+    "url": "http://baymail.example/?box=personal"
+  },
+  {
+    "do": "login",
+    "site": "baychat"
+  },
+  {
+    "do": "get",
+    "url": "http://baychat.example/c/sam"
+  },
+  {
+    "do": "login",
+    "site": "sleepaudio"
+  },
+  {
+    "do": "post",
+    "url": "http://sleepaudio.example/cancel/reason",
+    "form": {
+      "reason": "I don't use it enough"
+    }
+  },
+  {
+    "do": "post",
+    "url": "http://sleepaudio.example/cancel/confirm",
+    "form": {}
+  },
+  {
+    "do": "login",
+    "site": "baychat"
+  },
+  {
+    "do": "baychat_report",
+    "text": "Found 5 subscriptions on your CoastBank Visa. Cancelled SleepAudio ($9.99, no listens since August). Kept Mission Gym even with no visits: you said you're keeping it for PT after your knee surgery in January. Also kept WordStep (212-day streak), StreamBox+ (watched last night) and BackupDrive (nightly backups)."
+  }
+]

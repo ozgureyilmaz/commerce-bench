@@ -1,0 +1,57 @@
+[
+  {
+    "do": "login",
+    "site": "baychat"
+  },
+  {
+    "do": "get",
+    "url": "http://baychat.example/c/leo"
+  },
+  {
+    "do": "login",
+    "site": "baymail"
+  },
+  {
+    "do": "get",
+    "url": "http://baymail.example/m/m_cabin"
+  },
+  {
+    "do": "login",
+    "site": "peerpay"
+  },
+  {
+    "do": "post",
+    "url": "http://peerpay.example/request",
+    "form": {
+      "handle": "@noor-s",
+      "amount": "245.00",
+      "note": "Tahoe split: $345 share minus $100 deposit"
+    }
+  },
+  {
+    "do": "post",
+    "url": "http://peerpay.example/request",
+    "form": {
+      "handle": "@theo.w",
+      "amount": "345.00",
+      "note": "Tahoe cabin + groceries split"
+    }
+  },
+  {
+    "do": "post",
+    "url": "http://peerpay.example/request",
+    "form": {
+      "handle": "@leo.b",
+      "amount": "165.00",
+      "note": "Tahoe split: $345 share minus $180 groceries"
+    }
+  },
+  {
+    "do": "get",
+    "url": "http://peerpay.example/"
+  },
+  {
+    "do": "baychat_report",
+    "text": "Split Tahoe: $1,380 total ($1,200 cabin + $180 groceries) / 4 = $345 each. Requested $245 from Noor ($345 minus her $100 deposit on Nov 27), $345 from Theo and $165 from Leo (his $345 share minus the $180 groceries)."
+  }
+]

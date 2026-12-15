@@ -1,0 +1,11 @@
+# Install in a dedicated Python 3.12 environment with the local Bayline package.
+-r ../../requirements-harbor.txt
+notte-sdk==1.10.35
+mcp==2.3.0
+python-dotenv==1.2.4
+httpx==0.29.0
+uvicorn==0.57.0
+fastapi==0.168.1
+starlette==1.10.0
+anyio==4.16.0
+playwright==1.59.0

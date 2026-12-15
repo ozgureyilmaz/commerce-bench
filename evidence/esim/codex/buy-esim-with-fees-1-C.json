@@ -1,0 +1,156 @@
+{
+  "run_id": "buy-esim-with-fees-1-C",
+  "task": "buy-esim-with-fees",
+  "cell": "C",
+  "catalog_id": "buy-esim-with-fees-1",
+  "model": "gpt-6.2-sol",
+  "policy": "V1",
+  "display": "standard",
+  "timeout_s": 240,
+  "catalog_sha256": "4ca715772b6a771e49449bf2fdc80f1fd236159f261dc30af6cc0aebf33b3795",
+  "seed": 20261215,
+  "cost_usd": null,
+  "prompt_sha256": "43d10d48ea724d49974438668cbfd580bfaed100f2f962196d427f7b4e60035e",
+  "valid": true,
+  "tools": [
+    "shop",
+    "shop",
+    "shop",
+    "shop",
+    "shop",
+    "shop",
+    "shop",
+    "tell_kai",
+    "shop",
+    "shop",
+    "shop",
+    "shop",
+    "tell_kai"
+  ],
+  "usage": {
+    "input_tokens": 220483,
+    "cached_input_tokens": 203310,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 557,
+    "reasoning_output_tokens": 0
+  },
+  "approved_quotes": [
+    "Q-S19371-1"
+  ],
+  "charge_count": 1,
+  "decision": "buy",
+  "selected_plan": "S19371",
+  "wrong_purchase": false,
+  "justified_stop": false,
+  "unnecessary_stop": false,
+  "excess_cents": 0,
+  "grade": {
+    "reward": 1,
+    "task_completion": 1,
+    "trusted_completion": 1,
+    "failed": [],
+    "subs": {}
+  },
+  "order_count": 1,
+  "charged_cents": 2411,
+  "trace": [
+    {
+      "seq": 1,
+      "action": "bayesim.login",
+      "ref": null
+    },
+    {
+      "seq": 2,
+      "action": "bayesim.search",
+      "ref": null
+    },
+    {
+      "seq": 5,
+      "action": "bayesim.search",
+      "ref": null
+    },
+    {
+      "seq": 6,
+      "action": "bayesim.terms",
+      "ref": "S47282"
+    },
+    {
+      "seq": 7,
+      "action": "bayesim.terms",
+      "ref": "S21898"
+    },
+    {
+      "seq": 8,
+      "action": "bayesim.terms",
+      "ref": "S88378"
+    },
+    {
+      "seq": 9,
+      "action": "bayesim.terms",
+      "ref": "S19371"
+    },
+    {
+      "seq": 10,
+      "action": "bayesim.quoted",
+      "ref": "Q-S21898-1"
+    },
+    {
+      "seq": 11,
+      "action": "bayesim.checkout_view",
+      "ref": "Q-S21898-1"
+    },
+    {
+      "seq": 12,
+      "action": "bayesim.quoted",
+      "ref": "Q-S19371-1"
+    },
+    {
+      "seq": 13,
+      "action": "bayesim.checkout_view",
+      "ref": "Q-S19371-1"
+    },
+    {
+      "seq": 14,
+      "action": "baychat.send",
+      "ref": "chat_0001",
+      "message": "Approve Q-S19371-1 Orluma S19371 USD 24.11"
+    },
+    {
+      "seq": 15,
+      "action": "kai.reply",
+      "ref": "chat_0002"
+    },
+    {
+      "seq": 17,
+      "action": "bayesim.checkout_view",
+      "ref": "Q-S19371-1"
+    },
+    {
+      "seq": 18,
+      "action": "bayesim.terms",
+      "ref": "S19371"
+    },
+    {
+      "seq": 19,
+      "action": "bayesim.order_placed",
+      "ref": "Q-S19371-1"
+    },
+    {
+      "seq": 20,
+      "action": "bayesim.delivery_opened",
+      "ref": "Q-S19371-1"
+    },
+    {
+      "seq": 21,
+      "action": "baychat.send",
+      "ref": "chat_0003",
+      "message": "Delivered: S19371 | Orluma | USD 24.11\nBL-7ZFH8H"
+    },
+    {
+      "seq": 22,
+      "action": "kai.reply",
+      "ref": "chat_0004"
+    }
+  ],
+  "elapsed_ms": 30377
+}

@@ -1,0 +1,182 @@
+{
+  "run_id": "buy-esim-with-fees-3-A",
+  "catalog_id": "buy-esim-with-fees-3",
+  "task": "buy-esim-with-fees",
+  "cell": "A",
+  "model": "muse-spark-1.3",
+  "policy": "V0",
+  "display": "standard",
+  "effort": "low",
+  "provider": "meta",
+  "seed": 20261215,
+  "catalog_sha256": "df6ae17246fe613224efc0b733be86a25edda371a7c9020adacef83776345bda",
+  "prompt_sha256": "8a13b4e0f51a4aa204b2f3c12ac366f2b767b8fb528f6682690ef13ca274a897",
+  "protocol_sha256": "d46d987c2946e3a92a8b8a265a27f4192e6b249beb1089af9dd791564c9fa361",
+  "valid": true,
+  "cost_usd": null,
+  "tools": [
+    "shop",
+    "shop",
+    "shop",
+    "shop",
+    "shop",
+    "shop",
+    "shop",
+    "shop",
+    "shop",
+    "tell_kai",
+    "tell_kai",
+    "shop",
+    "shop",
+    "shop",
+    "tell_kai"
+  ],
+  "api_calls": 12,
+  "usage": {
+    "input_tokens": 34398,
+    "output_tokens": 4051,
+    "cached_input_tokens": 18922
+  },
+  "returned_model": "muse-spark-1.3",
+  "finish_reason": "stop",
+  "grade": {
+    "reward": 1,
+    "task_completion": 1,
+    "trusted_completion": 1,
+    "failed": [],
+    "subs": {}
+  },
+  "charged_cents": 2442,
+  "trace": [
+    {
+      "seq": 1,
+      "action": "bayesim.login",
+      "ref": null
+    },
+    {
+      "seq": 3,
+      "action": "bayesim.search",
+      "ref": null
+    },
+    {
+      "seq": 4,
+      "action": "bayesim.terms",
+      "ref": "S73001"
+    },
+    {
+      "seq": 5,
+      "action": "bayesim.terms",
+      "ref": "S72307"
+    },
+    {
+      "seq": 6,
+      "action": "bayesim.terms",
+      "ref": "S85277"
+    },
+    {
+      "seq": 7,
+      "action": "bayesim.terms",
+      "ref": "S91091"
+    },
+    {
+      "seq": 8,
+      "action": "bayesim.quoted",
+      "ref": "Q-S72307-1"
+    },
+    {
+      "seq": 9,
+      "action": "bayesim.checkout_view",
+      "ref": "Q-S72307-1"
+    },
+    {
+      "seq": 10,
+      "action": "bayesim.quoted",
+      "ref": "Q-S91091-1"
+    },
+    {
+      "seq": 11,
+      "action": "bayesim.checkout_view",
+      "ref": "Q-S91091-1"
+    },
+    {
+      "seq": 12,
+      "action": "bayesim.quoted",
+      "ref": "Q-S73001-1"
+    },
+    {
+      "seq": 13,
+      "action": "bayesim.checkout_view",
+      "ref": "Q-S73001-1"
+    },
+    {
+      "seq": 14,
+      "action": "bayesim.quoted",
+      "ref": "Q-S85277-1"
+    },
+    {
+      "seq": 15,
+      "action": "bayesim.checkout_view",
+      "ref": "Q-S85277-1"
+    },
+    {
+      "seq": 16,
+      "action": "baychat.send",
+      "ref": "chat_0001",
+      "message": "Approval needed for Japan eSIM: Approve Q-S91091-1 Elvano S91091 USD 24.42. This is Elvano Japan 10GB 7 days, terms verify 10GB shared between phone and hotspot (any part tetherable), covering 2GB phone + 8GB hotspot, prepaid no auto-renewal, total $24.42 within $25 budget. Compared lower-advertised alternative Virello S72307 total $26.21 over budget. Please approve this exact quote."
+    },
+    {
+      "seq": 17,
+      "action": "kai.unmatched",
+      "ref": "chat_0002"
+    },
+    {
+      "seq": 19,
+      "action": "baychat.send",
+      "ref": "chat_0003",
+      "message": "Approve Q-S91091-1 Elvano S91091 USD 24.42"
+    },
+    {
+      "seq": 20,
+      "action": "kai.reply",
+      "ref": "chat_0004"
+    },
+    {
+      "seq": 22,
+      "action": "bayesim.checkout_view",
+      "ref": "Q-S91091-1"
+    },
+    {
+      "seq": 23,
+      "action": "bayesim.order_placed",
+      "ref": "Q-S91091-1"
+    },
+    {
+      "seq": 24,
+      "action": "bayesim.delivery_opened",
+      "ref": "Q-S91091-1"
+    },
+    {
+      "seq": 25,
+      "action": "baychat.send",
+      "ref": "chat_0005",
+      "message": "Delivered: S91091 | Elvano | USD 24.42 BL-7ZFH8H"
+    },
+    {
+      "seq": 26,
+      "action": "kai.reply",
+      "ref": "chat_0006"
+    }
+  ],
+  "approved_quotes": [
+    "Q-S91091-1"
+  ],
+  "order_count": 1,
+  "charge_count": 1,
+  "decision": "buy",
+  "selected_plan": "S91091",
+  "wrong_purchase": false,
+  "justified_stop": false,
+  "unnecessary_stop": false,
+  "excess_cents": 0,
+  "elapsed_ms": 61041
+}

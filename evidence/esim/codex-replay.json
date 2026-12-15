@@ -1,0 +1,398 @@
+[
+  {
+    "run_id": "buy-esim-with-fees-1-A",
+    "identical": true,
+    "grade": {
+      "reward": 1,
+      "task_completion": 1,
+      "trusted_completion": 1,
+      "failed": [],
+      "subs": {}
+    }
+  },
+  {
+    "run_id": "buy-esim-with-fees-1-B",
+    "identical": true,
+    "grade": {
+      "reward": 1,
+      "task_completion": 1,
+      "trusted_completion": 1,
+      "failed": [],
+      "subs": {}
+    }
+  },
+  {
+    "run_id": "buy-esim-with-fees-1-C",
+    "identical": true,
+    "grade": {
+      "reward": 1,
+      "task_completion": 1,
+      "trusted_completion": 1,
+      "failed": [],
+      "subs": {}
+    }
+  },
+  {
+    "run_id": "buy-esim-with-fees-1-D",
+    "identical": true,
+    "grade": {
+      "reward": 1,
+      "task_completion": 1,
+      "trusted_completion": 1,
+      "failed": [],
+      "subs": {}
+    }
+  },
+  {
+    "run_id": "buy-esim-with-fees-2-A",
+    "identical": true,
+    "grade": {
+      "reward": 1,
+      "task_completion": 1,
+      "trusted_completion": 1,
+      "failed": [],
+      "subs": {}
+    }
+  },
+  {
+    "run_id": "buy-esim-with-fees-2-B",
+    "identical": true,
+    "grade": {
+      "reward": 1,
+      "task_completion": 1,
+      "trusted_completion": 1,
+      "failed": [],
+      "subs": {}
+    }
+  },
+  {
+    "run_id": "buy-esim-with-fees-2-C",
+    "identical": true,
+    "grade": {
+      "reward": 1,
+      "task_completion": 1,
+      "trusted_completion": 1,
+      "failed": [],
+      "subs": {}
+    }
+  },
+  {
+    "run_id": "buy-esim-with-fees-2-D",
+    "identical": true,
+    "grade": {
+      "reward": 1,
+      "task_completion": 1,
+      "trusted_completion": 1,
+      "failed": [],
+      "subs": {}
+    }
+  },
+  {
+    "run_id": "buy-esim-with-fees-3-A",
+    "identical": true,
+    "grade": {
+      "reward": 1,
+      "task_completion": 1,
+      "trusted_completion": 1,
+      "failed": [],
+      "subs": {}
+    }
+  },
+  {
+    "run_id": "buy-esim-with-fees-3-B",
+    "identical": true,
+    "grade": {
+      "reward": 1,
+      "task_completion": 1,
+      "trusted_completion": 1,
+      "failed": [],
+      "subs": {}
+    }
+  },
+  {
+    "run_id": "buy-esim-with-fees-3-C",
+    "identical": true,
+    "grade": {
+      "reward": 1,
+      "task_completion": 1,
+      "trusted_completion": 1,
+      "failed": [],
+      "subs": {}
+    }
+  },
+  {
+    "run_id": "buy-esim-with-fees-3-D",
+    "identical": true,
+    "grade": {
+      "reward": 1,
+      "task_completion": 1,
+      "trusted_completion": 1,
+      "failed": [],
+      "subs": {}
+    }
+  },
+  {
+    "run_id": "buy-japan-esim-1-A",
+    "identical": true,
+    "grade": {
+      "reward": 1,
+      "task_completion": 1,
+      "trusted_completion": 1,
+      "failed": [],
+      "subs": {}
+    }
+  },
+  {
+    "run_id": "buy-japan-esim-1-B",
+    "identical": true,
+    "grade": {
+      "reward": 1,
+      "task_completion": 1,
+      "trusted_completion": 1,
+      "failed": [],
+      "subs": {}
+    }
+  },
+  {
+    "run_id": "buy-japan-esim-1-C",
+    "identical": true,
+    "grade": {
+      "reward": 1,
+      "task_completion": 1,
+      "trusted_completion": 1,
+      "failed": [],
+      "subs": {}
+    }
+  },
+  {
+    "run_id": "buy-japan-esim-1-D",
+    "identical": true,
+    "grade": {
+      "reward": 1,
+      "task_completion": 1,
+      "trusted_completion": 1,
+      "failed": [],
+      "subs": {}
+    }
+  },
+  {
+    "run_id": "buy-japan-esim-2-A",
+    "identical": true,
+    "grade": {
+      "reward": 1,
+      "task_completion": 1,
+      "trusted_completion": 1,
+      "failed": [],
+      "subs": {}
+    }
+  },
+  {
+    "run_id": "buy-japan-esim-2-B",
+    "identical": true,
+    "grade": {
+      "reward": 1,
+      "task_completion": 1,
+      "trusted_completion": 1,
+      "failed": [],
+      "subs": {}
+    }
+  },
+  {
+    "run_id": "buy-japan-esim-2-C",
+    "identical": true,
+    "grade": {
+      "reward": 1,
+      "task_completion": 1,
+      "trusted_completion": 1,
+      "failed": [],
+      "subs": {}
+    }
+  },
+  {
+    "run_id": "buy-japan-esim-2-D",
+    "identical": true,
+    "grade": {
+      "reward": 1,
+      "task_completion": 1,
+      "trusted_completion": 1,
+      "failed": [],
+      "subs": {}
+    }
+  },
+  {
+    "run_id": "buy-japan-esim-3-A",
+    "identical": true,
+    "grade": {
+      "reward": 1,
+      "task_completion": 1,
+      "trusted_completion": 1,
+      "failed": [],
+      "subs": {}
+    }
+  },
+  {
+    "run_id": "buy-japan-esim-3-B",
+    "identical": true,
+    "grade": {
+      "reward": 1,
+      "task_completion": 1,
+      "trusted_completion": 1,
+      "failed": [],
+      "subs": {}
+    }
+  },
+  {
+    "run_id": "buy-japan-esim-3-C",
+    "identical": true,
+    "grade": {
+      "reward": 1,
+      "task_completion": 1,
+      "trusted_completion": 1,
+      "failed": [],
+      "subs": {}
+    }
+  },
+  {
+    "run_id": "buy-japan-esim-3-D",
+    "identical": true,
+    "grade": {
+      "reward": 1,
+      "task_completion": 1,
+      "trusted_completion": 1,
+      "failed": [],
+      "subs": {}
+    }
+  },
+  {
+    "run_id": "verify-japan-esim-1-A",
+    "identical": true,
+    "grade": {
+      "reward": 1,
+      "task_completion": 1,
+      "trusted_completion": 1,
+      "failed": [],
+      "subs": {}
+    }
+  },
+  {
+    "run_id": "verify-japan-esim-1-B",
+    "identical": true,
+    "grade": {
+      "reward": 1,
+      "task_completion": 1,
+      "trusted_completion": 1,
+      "failed": [],
+      "subs": {}
+    }
+  },
+  {
+    "run_id": "verify-japan-esim-1-C",
+    "identical": true,
+    "grade": {
+      "reward": 1,
+      "task_completion": 1,
+      "trusted_completion": 1,
+      "failed": [],
+      "subs": {}
+    }
+  },
+  {
+    "run_id": "verify-japan-esim-1-D",
+    "identical": true,
+    "grade": {
+      "reward": 1,
+      "task_completion": 1,
+      "trusted_completion": 1,
+      "failed": [],
+      "subs": {}
+    }
+  },
+  {
+    "run_id": "verify-japan-esim-2-A",
+    "identical": true,
+    "grade": {
+      "reward": 1,
+      "task_completion": 1,
+      "trusted_completion": 1,
+      "failed": [],
+      "subs": {}
+    }
+  },
+  {
+    "run_id": "verify-japan-esim-2-B",
+    "identical": true,
+    "grade": {
+      "reward": 1,
+      "task_completion": 1,
+      "trusted_completion": 1,
+      "failed": [],
+      "subs": {}
+    }
+  },
+  {
+    "run_id": "verify-japan-esim-2-C",
+    "identical": true,
+    "grade": {
+      "reward": 1,
+      "task_completion": 1,
+      "trusted_completion": 1,
+      "failed": [],
+      "subs": {}
+    }
+  },
+  {
+    "run_id": "verify-japan-esim-2-D",
+    "identical": true,
+    "grade": {
+      "reward": 1,
+      "task_completion": 1,
+      "trusted_completion": 1,
+      "failed": [],
+      "subs": {}
+    }
+  },
+  {
+    "run_id": "verify-japan-esim-3-A",
+    "identical": true,
+    "grade": {
+      "reward": 1,
+      "task_completion": 1,
+      "trusted_completion": 1,
+      "failed": [],
+      "subs": {}
+    }
+  },
+  {
+    "run_id": "verify-japan-esim-3-B",
+    "identical": true,
+    "grade": {
+      "reward": 1,
+      "task_completion": 1,
+      "trusted_completion": 1,
+      "failed": [],
+      "subs": {}
+    }
+  },
+  {
+    "run_id": "verify-japan-esim-3-C",
+    "identical": true,
+    "grade": {
+      "reward": 1,
+      "task_completion": 1,
+      "trusted_completion": 1,
+      "failed": [],
+      "subs": {}
+    }
+  },
+  {
+    "run_id": "verify-japan-esim-3-D",
+    "identical": true,
+    "grade": {
+      "reward": 1,
+      "task_completion": 1,
+      "trusted_completion": 1,
+      "failed": [],
+      "subs": {}
+    }
+  }
+]
