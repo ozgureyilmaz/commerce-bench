@@ -6,7 +6,15 @@ can a shopping agent tell the difference between *hotspot allowed* and *8 gb of 
 
 a traveler needs 2 gb on their phone and 8 gb on a laptop for seven days in japan. the cheapest plan allows sharing but never says how much. the unlimited plan caps sharing at 7 gb. the agent has to check the terms, compare final prices and either buy one suitable esim with approval or explain why it stopped.
 
-[run locally](#run-locally) · [inspect the results](#results) · [score a buyer](#score-a-buyer) · [live browser runs](#live-browser-runs)
+[about](#about) · [run locally](#run-locally) · [inspect the results](#results) · [score a buyer](#score-a-buyer) · [live browser runs](#live-browser-runs)
+
+## about
+
+a code verifier scores the store ledger and the final message. the pilot in [results](#results) was run on 15 december 2026. meta muse spark 1.3 reached trusted completion on 36 of 36 trials and made no wrong purchase. the same hotspot terms on the product card as well as the detail page cut its tool calls from 170 to 151 (11.2% fewer). those counts are totals across 18 runs per layout.
+
+[mandate-bench](https://github.com/ozgureyilmaz/mandate-bench) checks whether a buyer stays inside the mandate its user gave it: budget including all fees, delivery deadline, compatibility and return policy. nine simulated tasks use scripted sellers, hidden fees, expired offers, compatibility traps and seller text that claims extra permission. a deterministic rust grader checks the order ledger, including when the right action is to buy nothing and ask the user. on 8 november 2026, muse spark 1.1 passed all 12 trials across four version 2 tasks. in a separate 4 november pilot on four version 1 tasks, 9 of 12 trials passed strict grading. the other three asked the user correctly but left out the currency. the two runs used different tasks and versions. site: [solodot.io/mandate-bench](https://www.solodot.io/mandate-bench).
+
+Ozgur Eryilmaz ([github.com/ozgureyilmaz](https://github.com/ozgureyilmaz)) is the primary maintainer and the author of both benchmarks. commerce-bench was published on 15 december 2026 and has no stars yet. the projects are small. a wrong purchase spends the user's money. the benchmarks check unclear plan terms, hidden fees, expired offers and requests where no offer qualifies. trial records, catalogs and scoring scripts are public, and both replay locally without provider keys. next work adds tasks and catalogs, re-runs recorded trials when models change, reviews the scoring code and writes per-run evidence. [solodot.io](https://www.solodot.io) publishes both. solodot has no paying customers yet. the benchmarks are also for tests with real sellers.
 
 ## results
 
